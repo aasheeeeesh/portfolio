@@ -446,17 +446,33 @@ document.addEventListener('DOMContentLoaded',()=>{
 <p class="font-label-mono text-label-mono uppercase tracking-widest mb-2" style="color:#FF6200">&#8212; ACHIEVEMENTS</p>
 <h2 class="font-headline-md text-headline-md text-on-surface mb-stack-lg" style="font-size:32px">Recognition &amp; Certifications</h2>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-<div class="bg-card-rest border border-card-rest p-8 rounded-lg project-card transition-all duration-300">
+<div class="bg-card-rest border border-card-rest p-8 rounded-lg project-card transition-all duration-300 flex flex-col h-full">
 <div style="color:#FF6200;font-size:2rem;margin-bottom:12px">&#128188;</div>
 <h3 class="font-headline-md text-on-surface" style="font-size:20px;margin-bottom:8px">Accenture Software Engineering Simulation</h3>
 <p class="font-label-mono text-label-mono uppercase" style="color:#FF6200;font-size:11px;margin-bottom:8px">Accenture via Forage &bull; July 2025</p>
-<p class="text-on-surface-variant" style="font-size:15px">Industry tasks covering architecture, security, programming, testing, and Agile development.</p>
+<p class="text-on-surface-variant flex-grow" style="font-size:15px">Industry tasks covering architecture, security, programming, testing, and Agile development.</p>
+<button onclick="openCertModal('Aashish%20Arya%20-%20Feature%20Engineering%20-%20Copy.png', 'Accenture Software Engineering Simulation')" class="mt-4 px-4 py-2 border border-primary-container text-primary-container font-label-mono text-sm uppercase rounded hover:bg-primary-container hover:text-white transition-colors self-start">View Certificate</button>
 </div>
-<div class="bg-card-rest border border-card-rest p-8 rounded-lg project-card transition-all duration-300">
+<div class="bg-card-rest border border-card-rest p-8 rounded-lg project-card transition-all duration-300 flex flex-col h-full">
 <div style="color:#FF6200;font-size:2rem;margin-bottom:12px">&#128200;</div>
 <h3 class="font-headline-md text-on-surface" style="font-size:20px;margin-bottom:8px">Feature Engineering Certification</h3>
 <p class="font-label-mono text-label-mono uppercase" style="color:#FF6200;font-size:11px;margin-bottom:8px">Kaggle &bull; August 2025</p>
-<p class="text-on-surface-variant" style="font-size:15px">Proficiency in feature creation, preprocessing, and optimization to improve ML model performance.</p>
+<p class="text-on-surface-variant flex-grow" style="font-size:15px">Proficiency in feature creation, preprocessing, and optimization to improve ML model performance.</p>
+<button onclick="openCertModal('Aashish%20Arya%20-%20Feature%20Engineering.png', 'Feature Engineering Certification')" class="mt-4 px-4 py-2 border border-primary-container text-primary-container font-label-mono text-sm uppercase rounded hover:bg-primary-container hover:text-white transition-colors self-start">View Certificate</button>
+</div>
+<div class="bg-card-rest border border-card-rest p-8 rounded-lg project-card transition-all duration-300 flex flex-col h-full">
+<div style="color:#FF6200;font-size:2rem;margin-bottom:12px">&#129302;</div>
+<h3 class="font-headline-md text-on-surface" style="font-size:20px;margin-bottom:8px">Anthropic Claude 101</h3>
+<p class="font-label-mono text-label-mono uppercase" style="color:#FF6200;font-size:11px;margin-bottom:8px">Anthropic &bull; May 2026</p>
+<p class="text-on-surface-variant flex-grow" style="font-size:15px">Fundamental concepts of using Claude and prompt engineering techniques.</p>
+<button onclick="openCertModal('claude_certificate101.pdf', 'Anthropic Claude 101')" class="mt-4 px-4 py-2 border border-primary-container text-primary-container font-label-mono text-sm uppercase rounded hover:bg-primary-container hover:text-white transition-colors self-start">View Certificate</button>
+</div>
+<div class="bg-card-rest border border-card-rest p-8 rounded-lg project-card transition-all duration-300 flex flex-col h-full">
+<div style="color:#FF6200;font-size:2rem;margin-bottom:12px">&#128187;</div>
+<h3 class="font-headline-md text-on-surface" style="font-size:20px;margin-bottom:8px">GitHub Foundations</h3>
+<p class="font-label-mono text-label-mono uppercase" style="color:#FF6200;font-size:11px;margin-bottom:8px">GitHub &bull; May 2026</p>
+<p class="text-on-surface-variant flex-grow" style="font-size:15px">Core concepts of Git, GitHub, repositories, commits, branches, and collaboration workflows.</p>
+<button onclick="openCertModal('github_foundations_certificate.pdf', 'GitHub Foundations')" class="mt-4 px-4 py-2 border border-primary-container text-primary-container font-label-mono text-sm uppercase rounded hover:bg-primary-container hover:text-white transition-colors self-start">View Certificate</button>
 </div>
 </div>
 </section>
@@ -514,4 +530,60 @@ document.addEventListener('DOMContentLoaded',()=>{
             © 2026 Aashish Arya &middot; Built with passion &middot; IIIT Delhi
         </p>
 </footer>
+
+<!-- Certificate Modal -->
+<div id="certModal" class="fixed inset-0 z-[100] hidden items-center justify-center bg-black/80 backdrop-blur-sm transition-opacity duration-300 opacity-0">
+  <div class="relative w-11/12 max-w-5xl h-[85vh] bg-surface-container-high rounded-xl border border-outline-variant flex flex-col overflow-hidden shadow-2xl">
+    <!-- Header -->
+    <div class="flex justify-between items-center p-4 border-b border-outline-variant bg-surface-container">
+      <h3 id="certModalTitle" class="font-headline-md text-on-surface text-xl">Certificate</h3>
+      <button onclick="closeCertModal()" class="text-on-surface-variant hover:text-error transition-colors flex items-center justify-center w-8 h-8 rounded-full hover:bg-surface-container-highest">
+        <span class="material-symbols-outlined text-2xl">close</span>
+      </button>
+    </div>
+    <!-- Content -->
+    <div class="flex-1 w-full h-full bg-[#0A0B0D] relative flex items-center justify-center p-4">
+      <iframe id="certModalFrame" class="w-full h-full border-none rounded bg-white hidden" src=""></iframe>
+      <img id="certModalImage" class="max-w-full max-h-full object-contain hidden rounded" src="" alt="Certificate" />
+    </div>
+  </div>
+</div>
+
+<script>
+  const modal = document.getElementById('certModal');
+  const modalFrame = document.getElementById('certModalFrame');
+  const modalImage = document.getElementById('certModalImage');
+  const modalTitle = document.getElementById('certModalTitle');
+
+  function openCertModal(fileUrl, title) {
+    modalTitle.textContent = title;
+    
+    if (fileUrl.toLowerCase().endsWith('.png') || fileUrl.toLowerCase().endsWith('.jpg')) {
+      modalFrame.classList.add('hidden');
+      modalImage.classList.remove('hidden');
+      modalImage.src = fileUrl;
+    } else {
+      modalImage.classList.add('hidden');
+      modalFrame.classList.remove('hidden');
+      modalFrame.src = fileUrl;
+    }
+    
+    modal.classList.remove('hidden');
+    modal.classList.add('flex');
+    // small delay for transition to trigger
+    setTimeout(() => {
+      modal.classList.remove('opacity-0');
+    }, 10);
+  }
+
+  function closeCertModal() {
+    modal.classList.add('opacity-0');
+    setTimeout(() => {
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      modalFrame.src = '';
+      modalImage.src = '';
+    }, 300);
+  }
+</script>
 </body></html>
