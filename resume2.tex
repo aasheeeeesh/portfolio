@@ -1,0 +1,104 @@
+\documentclass[11pt,a4paper]{article}
+
+% -------------------- Packages --------------------
+% Reduced margins to 0.6in to allow more text per line and fit on one page
+\usepackage[a4paper,margin=0.6in]{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[colorlinks=true, linkcolor=blue, urlcolor=blue, citecolor=blue]{hyperref}
+\usepackage{tabularx}
+\usepackage{fontawesome}
+\usepackage{setspace}
+
+% -------------------- Formatting --------------------
+% Reduced from 1.1 to 1.05 to save space
+\setstretch{1.05}
+\pagenumbering{gobble}
+
+% Adjusted section spacing to pull content up
+\titleformat{\section}{\large\bfseries}{}{0em}{}[\titlerule]
+\titlespacing*{\section}{0pt}{6pt}{4pt}
+
+% Small but distinct separation between items
+\setlist[itemize]{itemsep=0pt, topsep=0pt, leftmargin=1.2em}
+
+% -------------------- Commands --------------------
+\newcommand{\resumeProject}[2]{
+  \begin{tabularx}{\textwidth}{X r}
+    \textbf{#1} & {#2} \\
+  \end{tabularx}
+}
+
+% -------------------- Document --------------------
+\begin{document}
+
+% -------------------- Header --------------------
+\begin{center}
+{\LARGE \textbf{Aashish Arya}} \\[2pt]
+\href{mailto:aashish24011@iiitd.ac.in}{aashish24011@iiitd.ac.in} $|$
+\href{https://www.linkedin.com/in/aashish-arya-44b464313/}{LinkedIn} $|$
+\href{https://github.com/aasheeeeesh}{GitHub}
+\end{center}
+
+% -------------------- Education --------------------
+\section*{Education}
+
+\begin{tabularx}{\textwidth}{X r}
+\textbf{Indraprastha Institute of Information Technology, Delhi} &
+{Aug. 2024 -- June 2028} \\
+B.Tech in Computer Science and Biosciences & CGPA: 7.0/10.0 \\
+\end{tabularx}
+
+% -------------------- Skills --------------------
+\section*{Skills}
+
+\textbf{Expertise Area:} Data Structures and Algorithms, Machine Learning, Deep Learning, Object Oriented Programming, Linear Algebra \\
+\textbf{Languages:} C++, Python, Java, SQL, JavaScript, HTML/CSS \\
+\textbf{Frameworks/Tools:} Git, GitHub, PyTorch, TensorFlow, NumPy, Pandas, Scikit-learn, Seaborn, Matplotlib, JDBC, Maven, HTML5, CSS3, Swing, VS Code, IntelliJ IDEA \\
+\textbf{Technical Electives:} Operating Systems, Computer Organization, Probability and Statistics, Discrete Mathematics, Advanced Programming, Statistical Machine Learning, Database Management System
+
+% -------------------- Projects --------------------
+\section*{Projects}
+
+\resumeProject
+{\href{https://github.com/aasheeeeesh/FullStack_ERP}{University ERP System \faGithub}}
+{Oct. 2025 -- Dec. 2025}
+\begin{itemize}
+  \item Architected a scalable desktop ERP with Role-Based Access Control, securely managing authentication for 3 distinct user roles and streamlining enrollment processing by 40\%.
+  \item Implemented a two-database MariaDB architecture with full CRUD dashboards for students, instructors, and admins using JDBC and Maven.
+\end{itemize}
+
+\resumeProject
+{\href{https://github.com/aasheeeeesh/DermAssist}{DermAssist \faGithub}}
+{May 2026}
+\begin{itemize}
+  \item Architected a high-precision dermatological screening pipeline combining CNN feature extraction with classical statistical classifiers (SVM-RBF), evaluated on a diverse dataset of 10,000+ clinical images.
+  \item Integrated Explainable AI (XAI) to generate per-pixel importance maps (Captum occlusion), achieving 88.6\% diagnostic accuracy and 0.95 AUC-ROC.
+\end{itemize}
+
+\resumeProject
+{\href{https://github.com/aasheeeeesh/university-budget-system}{Campus Financial Operations System \faGithub}}
+{Apr. 2026 -- May 2026}
+\begin{itemize}
+  \item Developed a secure full-stack financial dashboard with JWT-driven RBAC for 5 distinct user roles to enable real-time expenditure monitoring and fund allocation across 15+ academic departments.
+  \item Engineered automated reporting modules and structured audit trails, accelerating monthly budget reconciliation by 35\%.
+\end{itemize}
+
+\resumeProject
+{\href{https://github.com/aasheeeeesh/NBA-model}{NBA Playing Time Prediction Model \faGithub}}
+{July 2025}
+\begin{itemize}
+  \item Engineered a machine learning pipeline using Scikit-Learn to forecast player playing time (Minutes Played), incorporating custom basketball feature engineering (TS\%, Games Started ratio) and strict data splits.
+  \item Conducted Bayesian Hyperparameter Optimization (Hyperopt) and trained a Stacked Generalization ensemble (Random Forest and HistGradientBoosting) to achieve a 94.20\% R² score and 1.65 MAE.
+\end{itemize}
+
+% -------------------- Certifications --------------------
+\section*{Certifications}
+
+\begin{itemize}[leftmargin=0.15in]
+  \item \textbf{GitHub Foundations Certification} (GitHub) $|$ \href{https://drive.google.com/drive/folders/1A7PBwMGI3k5Bqsrez6BuEV2HfDgWG45f}{Certificate} (May 2026) -- Verified proficiency in core Git, GitHub repository management, branching, and collaborative workflows.
+  \item \textbf{Anthropic Claude Certifications} (Anthropic) $|$ \href{https://drive.google.com/drive/folders/10RrP7SXkQqomoI2Yl_Gwb8ZU2n9lRQhl}{Certificate} (May 2026) -- Completed training on using Claude for advanced software engineering tasks, AI-assisted development, and prompt engineering.
+  \item \textbf{Accenture Software Engineering Job Simulation} (Forage) $|$ \href{https://drive.google.com/file/d/15WM-F-L65ePTV_rmyFDrc7Yp2KcrARSk/view?usp=drive_link}{Certificate} (July 2025) -- Completed simulation covering software architecture, security, programming, testing, and Agile development.
+\end{itemize}
+
+\end{document}
