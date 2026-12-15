@@ -1,669 +1,527 @@
 <!DOCTYPE html>
-
-<html class="dark" lang="en"><head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Aashish Arya - Developer Portfolio</title>
-<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400&amp;family=JetBrains+Mono:wght@500&amp;family=Space+Grotesk:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<script id="tailwind-config">
-  tailwind.config = {
-    darkMode: "class",
-    theme: {
-      extend: {
-        "colors": {
-                "secondary-fixed-dim": "#ffb597",
-                "on-tertiary": "#003257",
-                "surface": "#1e100a",
-                "on-secondary-container": "#ff9c72",
-                "tertiary-container": "#009afc",
-                "tertiary": "#9dcaff",
-                "surface-container-lowest": "#180b06",
-                "on-error-container": "#ffdad6",
-                "on-secondary-fixed": "#360f00",
-                "outline-variant": "#5a4137",
-                "primary": "#ffb597",
-                "on-tertiary-fixed": "#001d35",
-                "primary-container": "#ff6200",
-                "surface-dim": "#1e100a",
-                "on-primary": "#591d00",
-                "on-secondary-fixed-variant": "#7c2e05",
-                "on-surface-variant": "#e3bfb1",
-                "inverse-primary": "#a53d00",
-                "error": "#ffb4ab",
-                "secondary": "#ffb597",
-                "on-tertiary-fixed-variant": "#00497c",
-                "error-container": "#93000a",
-                "on-error": "#690005",
-                "primary-fixed-dim": "#ffb597",
-                "surface-container": "#2b1c16",
-                "tertiary-fixed": "#d1e4ff",
-                "background": "#1e100a",
-                "surface-container-high": "#362620",
-                "on-background": "#f9ddd2",
-                "on-primary-fixed": "#360f00",
-                "secondary-fixed": "#ffdbcd",
-                "surface-variant": "#42312a",
-                "on-surface": "#f9ddd2",
-                "on-tertiary-container": "#003053",
-                "tertiary-fixed-dim": "#9dcaff",
-                "on-secondary": "#591d00",
-                "outline": "#aa8a7d",
-                "surface-container-highest": "#42312a",
-                "surface-bright": "#47352e",
-                "primary-fixed": "#ffdbcd",
-                "surface-tint": "#ffb597",
-                "inverse-surface": "#f9ddd2",
-                "on-primary-container": "#541b00",
-                "surface-container-low": "#271812",
-                "inverse-on-surface": "#3d2d26",
-                "on-primary-fixed-variant": "#7e2c00",
-                "secondary-container": "#7c2e05"
-        },
-        "borderRadius": {
-                "DEFAULT": "0.125rem",
-                "lg": "0.25rem",
-                "xl": "0.5rem",
-                "full": "0.75rem"
-        },
-        "spacing": {
-                "stack-md": "16px",
-                "gutter": "24px",
-                "stack-lg": "32px",
-                "section-padding": "120px",
-                "stack-sm": "8px",
-                "container-max": "1200px"
-        },
-        "fontFamily": {
-                "body-base": [
-                        "Inter"
-                ],
-                "headline-md": [
-                        "Space Grotesk"
-                ],
-                "label-mono": [
-                        "JetBrains Mono"
-                ],
-                "display-lg-mobile": [
-                        "Space Grotesk"
-                ],
-                "display-lg": [
-                        "Space Grotesk"
-                ]
-        },
-        "fontSize": {
-                "body-base": [
-                        "16px",
-                        {
-                                "lineHeight": "1.6",
-                                "fontWeight": "400"
-                        }
-                ],
-                "headline-md": [
-                        "32px",
-                        {
-                                "lineHeight": "1.3",
-                                "fontWeight": "600"
-                        }
-                ],
-                "label-mono": [
-                        "14px",
-                        {
-                                "lineHeight": "1.0",
-                                "letterSpacing": "0.05em",
-                                "fontWeight": "500"
-                        }
-                ],
-                "display-lg-mobile": [
-                        "40px",
-                        {
-                                "lineHeight": "1.2",
-                                "fontWeight": "700"
-                        }
-                ],
-                "display-lg": [
-                        "64px",
-                        {
-                                "lineHeight": "1.1",
-                                "letterSpacing": "-0.02em",
-                                "fontWeight": "700"
-                        }
-                ]
-        }
-},
-    },
-  }
-</script>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aashish Arya portfolio</title>
+<meta name="claude:search" content="A dark developer portfolio that an AI agent appears to build as you scroll. Each section starts as a blue wireframe, a red scan line passes over it and the real content assembles, while a small agent console logs every step and a progress bar fills. Black, white, red and blue; also called a personal website, résumé site or dev portfolio.">
+<meta name="description" content="Aashish Arya: B.Tech CS + Biosciences at IIIT Delhi. Projects in ML, retrieval, health tech and systems.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
-        body {
-            background-color: #0A0B0D;
-            color: #f9ddd2;
-        }
-        .bg-card-rest {
-            background-color: #1A1B1E;
-        }
-        .border-card-rest {
-            border-color: #2D2E32;
-        }
-        .project-card:hover {
-            border-top: 2px solid #FF6200;
-            box-shadow: 0px 0px 30px rgba(255, 98, 0, 0.1);
-        }
-        .project-card:hover h3 {
-            transform: translateY(-4px);
-        }
-        .hero-mesh {
-            background-image: radial-gradient(at 0% 0%, hsla(23,100%,50%,0.05) 0px, transparent 50%),
-                              radial-gradient(at 100% 100%, hsla(23,100%,50%,0.05) 0px, transparent 50%);
-        }
-        .timeline-line::before {
-            content: '';
-            position: absolute;
-            left: 0;
-            top: 0;
-            height: 100%;
-            width: 2px;
-            background-color: #2D2E32;
-            z-index: 0;
-        }
-        .timeline-line::after {
-            content: '';
-            position: absolute;
-            left: 0;
-            top: 0;
-            height: 100%; /* Ideally animated via JS on scroll, but CSS here */
-            width: 2px;
-            background-color: #FF6200;
-            z-index: 1;
-        }
-    </style>
+:root{color-scheme:dark;
+--bg:#07080c;--bg2:#0c0e15;--sf:#11141d;--sf2:#171b27;--line:#222838;
+--ink:#f5f6fa;--mute:#9ba1b6;--dim:#646b82;
+--red:#ff2e43;--red2:#ff6474;--blue:#3d7bff;--blue2:#8fb0ff;
+--mono:"JetBrains Mono",ui-monospace,Consolas,monospace;
+--head:"Space Grotesk",Inter,system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px;background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+h1,h2,h3{font-family:var(--head);font-weight:600;line-height:1.05;margin:0}
+h1{font-size:clamp(42px,6.4vw,76px);letter-spacing:-.025em;font-weight:700}
+h1 span{display:block;color:var(--mute);font-weight:500}
+h2{font-size:clamp(32px,4.4vw,52px);letter-spacing:-.015em}
+h3{font-size:21px;line-height:1.2}
+p{margin:0}
+.band{position:relative;overflow:hidden;padding-block:clamp(64px,9vw,128px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{position:relative;max-width:1240px;margin:0 auto}
+.b2{background:var(--bg2)}
+.grid-bg{background-image:linear-gradient(rgba(61,123,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(61,123,255,.07) 1px,transparent 1px);background-size:48px 48px}
+:focus-visible{outline:3px solid var(--blue2);outline-offset:2px}
 
-<style>
-html { scroll-behavior: smooth; }
-.fade-up { opacity: 0; transform: translateY(30px); transition: opacity 0.6s ease, transform 0.6s ease; }
-.fade-up.visible { opacity: 1; transform: translateY(0); }
-.project-card { transition: all 0.25s ease; border-top: 2px solid transparent; }
-.project-card:hover { border-top-color: #FF6200 !important; transform: translateY(-4px); box-shadow: 0 8px 32px rgba(255,98,0,0.15); }
-body { background-color: #0A0B0D !important; }
+/* nav + progress */
+nav{position:sticky;top:0;z-index:20;background:rgba(7,8,12,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .in{display:flex;align-items:center;gap:16px;padding:12px max(5vw,16px)}
+.logo{display:flex;align-items:center;gap:10px;font:600 18px var(--head);text-decoration:none}
+.logo i{width:12px;height:12px;background:var(--red);border-radius:3px;box-shadow:6px 6px 0 -1px var(--blue)}
+.links{display:flex;gap:2px;margin-left:auto}
+.links a{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--mute);font-size:15px;padding:10px;border-radius:8px}
+.links a:hover{color:var(--ink);background:var(--sf)}
+.links a i{width:8px;height:8px;border-radius:50%;border:1.5px solid var(--dim);transition:background .3s,border-color .3s}
+.links a.building i{border-color:var(--red);background:var(--red);animation:pulse 1s infinite}
+.links a.done i{border-color:var(--blue);background:var(--blue)}
+.links a.done{color:var(--ink)}
+.prog{height:3px;background:var(--line)}
+.prog i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--blue),var(--red))}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 20px;border-radius:10px;font:500 15px Inter,sans-serif;text-decoration:none;border:1px solid var(--line);background:var(--sf);color:var(--ink);cursor:pointer}
+.btn:hover{border-color:var(--blue)}
+.btn.red{background:var(--red);border-color:var(--red);color:#fff}
+.btn.red:hover{background:#e8213a}
+@media(max-width:860px){.links{display:none}nav .btn{margin-left:auto}}
+@keyframes pulse{50%{opacity:.35}}
+
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(32px,5vw,72px);align-items:center;min-height:min(78vh,760px)}
+.lede{font-size:clamp(18px,2vw,21px);color:var(--mute);margin:24px 0 30px;max-width:36ch}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.who{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.who span{font-size:14px;color:var(--mute);border:1px solid var(--line);border-radius:999px;padding:6px 14px;background:var(--bg)}
+.who b{color:var(--ink);font-weight:600}
+.glow{position:absolute;inset:auto -10% -40% auto;width:60%;aspect-ratio:1;background:radial-gradient(closest-side,rgba(255,46,67,.22),transparent);pointer-events:none}
+.glow.b{inset:-30% auto auto -15%;background:radial-gradient(closest-side,rgba(61,123,255,.22),transparent)}
+@media(max-width:940px){.hero{grid-template-columns:minmax(0,1fr);min-height:0}}
+
+/* console */
+.con{background:#0a0c12;border:1px solid var(--line);border-radius:16px;box-shadow:0 40px 80px -30px rgba(61,123,255,.35),0 0 0 1px rgba(255,255,255,.03) inset;overflow:hidden;font:14px/1.75 var(--mono)}
+.bar{display:flex;align-items:center;gap:8px;padding:12px 16px;background:var(--sf);border-bottom:1px solid var(--line)}
+.bar i{width:11px;height:11px;border-radius:50%;background:#2a3042}
+.bar i:first-child{background:var(--red)}.bar i:nth-child(2){background:var(--blue)}
+.bar span{margin-left:8px;color:var(--dim);font-size:13px}
+.bar button{margin-left:auto;background:none;border:1px solid var(--line);color:var(--ink);border-radius:8px;font:13px var(--mono);padding:0 12px;min-height:32px;cursor:pointer}
+.bar button:hover{border-color:var(--red)}
+.run{padding:18px 18px 22px;overflow-x:auto}
+.ln{display:flex;gap:10px;white-space:nowrap;opacity:0;animation:in .3s ease-out forwards;animation-delay:calc(var(--i)*.22s)}
+.ln .k{color:var(--blue2)}
+.ln .ok{color:var(--ink);margin-left:auto;padding-left:24px}
+.ln .ok::before{content:"✓ ";color:var(--blue2)}
+.ln.p{color:#fff;font-weight:500}.ln.p::before{content:"›";color:var(--red)}
+.ln.h{color:var(--dim);margin-top:12px}
+.plan{display:flex;flex-wrap:wrap;gap:4px 16px;white-space:normal}
+.plan span{color:var(--dim)}
+.plan span::before{content:"○ ";color:var(--dim)}
+.plan span.building{color:var(--red2)}.plan span.building::before{content:"◐ ";color:var(--red)}
+.plan span.done{color:var(--ink)}.plan span.done::before{content:"✓ ";color:var(--blue2)}
+.ln.w{margin-top:12px;color:var(--red2)}
+.cur{display:inline-block;width:8px;height:16px;background:var(--red);vertical-align:-3px;animation:blink 1s steps(1) infinite}
+@keyframes in{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+@keyframes blink{50%{opacity:0}}
+.cue{display:flex;align-items:center;gap:10px;margin-top:20px;color:var(--dim);font:13px var(--mono)}
+.cue i{width:18px;height:28px;border:1.5px solid var(--dim);border-radius:10px;position:relative}
+.cue i::after{content:"";position:absolute;left:50%;top:6px;width:3px;height:6px;margin-left:-1.5px;border-radius:2px;background:var(--red);animation:cue 1.6s infinite}
+@keyframes cue{to{transform:translateY(8px);opacity:0}}
+
+/* step header */
+.head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:14px 24px;margin-bottom:40px}
+.st{display:inline-flex;align-items:center;gap:10px;font:13px var(--mono);color:var(--mute);border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:6px 14px}
+.st::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--blue)}
+.step.pending .st{border-style:dashed;color:var(--dim)}.step.pending .st::before{background:transparent;border:1.5px solid var(--dim)}
+.step.building .st{color:var(--red2);border-color:rgba(255,46,67,.5)}.step.building .st::before{background:var(--red);animation:pulse .8s infinite}
+
+/* the build effect */
+.u{transition:outline-color .4s}
+.u>*{transition:opacity .45s ease-out,transform .45s ease-out}
+.step.pending .u:not(.on){outline:1.5px dashed rgba(61,123,255,.55);outline-offset:-1px;border-color:transparent!important;background:rgba(61,123,255,.035)!important;box-shadow:none!important}
+.step.pending .u:not(.on)>*{opacity:0;transform:translateY(10px)}
+.step.pending .u:not(.on) .tr i{width:0!important}
+.scan{position:absolute;left:0;right:0;top:0;height:2px;background:var(--red);box-shadow:0 0 24px 4px rgba(255,46,67,.55);opacity:0;pointer-events:none;z-index:3}
+.step.building .scan{animation:scan 1.1s ease-in-out forwards}
+@keyframes scan{0%{opacity:1;transform:translateY(0)}90%{opacity:1}100%{opacity:0;transform:translateY(var(--h,600px))}}
+
+/* about */
+.about{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,72px);align-items:start}
+.txt p{font-size:clamp(18px,1.8vw,21px);max-width:56ch}
+.txt p+p{margin-top:18px;color:var(--mute);font-size:17px}
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.figs div{background:var(--sf);border:1px solid var(--line);border-radius:14px;padding:20px}
+.figs b{display:block;font:700 clamp(38px,4.4vw,54px)/1 var(--head)}
+.figs div:nth-child(1) b,.figs div:nth-child(4) b{color:var(--red)}
+.figs span{color:var(--mute);font-size:15px}
+.edu{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:40px}
+.edu div{background:var(--sf);border:1px solid var(--line);border-radius:14px;padding:20px 22px}
+.edu small{display:block;color:var(--blue2);font:13px var(--mono)}
+.edu b{display:block;font:600 19px/1.3 var(--head);margin:6px 0 4px}
+.edu span{color:var(--mute);font-size:15px}
+@media(max-width:940px){.about{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.edu{grid-template-columns:minmax(0,1fr)}}
+
+/* projects */
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{display:flex;flex-direction:column;gap:12px;background:var(--sf);border:1px solid var(--line);border-radius:16px;padding:22px;transition:border-color .2s,transform .2s}
+.card:hover{border-color:var(--blue);transform:translateY(-2px)}
+.card .top{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font:13px var(--mono);color:var(--dim)}
+.card .top b{font-weight:500;color:var(--blue2)}
+.card .m{font:700 clamp(30px,3vw,40px)/1 var(--head);color:var(--red)}
+.card .m small{display:block;font:400 14px/1.45 Inter,sans-serif;color:var(--mute);margin-top:6px}
+.card p{color:var(--mute);font-size:15.5px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
+.tags span{font:13px var(--mono);padding:3px 10px;border-radius:6px;background:rgba(61,123,255,.12);color:var(--blue2)}
+.go{display:flex;flex-wrap:wrap;gap:4px 18px;font-weight:500;font-size:15px}
+.go a{text-decoration:none;border-bottom:1.5px solid var(--red);padding:6px 0}
+.go a:hover{color:var(--red2)}
+.card.big{grid-column:span 2;background:linear-gradient(160deg,#141a2e,#11141d 60%);border-color:#2a3a66}
+.card.big h3{font-size:clamp(24px,2.8vw,32px)}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr);gap:24px}
+.steps{list-style:none;margin:0;padding:0;font:13.5px/1.5 var(--mono);color:var(--ink);border-left:1.5px solid #2a3a66}
+.steps li{position:relative;padding:4px 0 12px 18px}
+.steps li::before{content:"";position:absolute;left:-6px;top:10px;width:10px;height:10px;border-radius:50%;background:#11141d;border:2px solid var(--blue)}
+.steps li:last-child::before{border-color:var(--red);background:var(--red)}
+@media(max-width:1020px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:660px){.grid{grid-template-columns:minmax(0,1fr)}.card.big{grid-column:auto}.split{grid-template-columns:minmax(0,1fr)}}
+
+/* tools */
+.tools{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.tools>div{background:var(--sf);border:1px solid var(--line);border-radius:14px;padding:20px}
+.tools h3{font-size:17px;margin-bottom:4px}
+.tools small{display:block;color:var(--dim);font:13px var(--mono);margin-bottom:14px}
+.tools ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.tools li{font:14px var(--mono);padding:6px 12px;border-radius:8px;background:var(--bg);border:1px solid var(--line)}
+.tools li::before{content:"✓ ";color:var(--blue2)}
+@media(max-width:940px){.tools{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.tools{grid-template-columns:minmax(0,1fr)}}
+
+/* coding */
+.evals{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,56px);align-items:start}
+.row{display:grid;grid-template-columns:9em minmax(0,1fr) 4.5em;gap:14px;align-items:center;padding:13px 0;border-bottom:1px solid var(--line)}
+.row span{color:var(--mute);font-size:15px}
+.tr{height:10px;border-radius:99px;background:var(--sf2);overflow:hidden}
+.tr i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--blue),var(--red));transition:width 1s cubic-bezier(.2,.7,.2,1)}
+.row b{font:600 20px var(--head);text-align:right}
+.pf{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.pf a{display:block;text-decoration:none;background:var(--sf);border:1px solid var(--line);border-radius:14px;padding:18px}
+.pf a:hover{border-color:var(--red)}
+.pf small{color:var(--blue2);font:13px var(--mono)}
+.pf b{display:block;font:700 clamp(34px,4vw,46px)/1.1 var(--head);margin:6px 0 2px}
+.pf span{color:var(--mute);font-size:15px}
+.note{margin-top:16px;color:var(--dim);font-size:14px}
+@media(max-width:940px){.evals{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:420px){.row{grid-template-columns:7.2em minmax(0,1fr) 3.6em}}
+
+/* certificates */
+.checks{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.checks li{display:grid;grid-template-columns:32px minmax(0,1fr) auto;gap:16px;align-items:start;padding:20px;background:var(--sf);border:1px solid var(--line);border-radius:14px}
+.checks svg{width:32px;height:32px}
+.checks b{font:600 18px/1.3 var(--head)}
+.checks small{display:block;color:var(--blue2);font:13px var(--mono);margin-top:4px}
+.checks p{color:var(--mute);font-size:15px;margin-top:6px}
+.checks a{font-size:15px;font-weight:500;text-decoration:none;border-bottom:1.5px solid var(--red);padding:4px 0;white-space:nowrap}
+.interests{display:flex;flex-wrap:wrap;gap:8px;margin-top:32px;align-items:center;color:var(--dim);font:13px var(--mono)}
+.interests span{font:15px Inter,sans-serif;padding:7px 14px;border-radius:999px;border:1px solid var(--line);color:var(--ink)}
+@media(max-width:820px){.checks{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:420px){.checks li{grid-template-columns:32px minmax(0,1fr)}.checks a{grid-column:2;justify-self:start}}
+
+/* contact */
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.contact h2{font-size:clamp(36px,5.4vw,64px)}
+.contact h2 em{font-style:normal;color:var(--mute)}
+.contact .lede{margin-bottom:0}
+.prompt{background:#0a0c12;border:1px solid var(--line);border-radius:16px;padding:20px;font:15px/1.6 var(--mono)}
+.prompt .q{color:var(--mute)}.prompt .q::before{content:"› ";color:var(--red)}
+.mail{display:flex;flex-wrap:wrap;align-items:center;gap:12px;justify-content:space-between;margin:14px 0 16px;padding:14px;border-radius:10px;background:var(--sf);border:1px solid #2a3a66;font-size:clamp(14px,1.8vw,17px);overflow-wrap:anywhere}
+.soc{display:flex;flex-wrap:wrap;gap:10px}
+.soc a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--line);text-decoration:none;font:14px var(--mono)}
+.soc a:hover{border-color:var(--blue);color:var(--blue2)}
+.done-banner{margin-top:56px;display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;align-items:center;padding-top:22px;border-top:1px solid var(--line);color:var(--dim);font-size:14px}
+.done-banner b{font:500 14px var(--mono);color:var(--blue2)}
+@media(max-width:940px){.contact{grid-template-columns:minmax(0,1fr)}}
+
+/* floating agent HUD */
+.hud{position:fixed;right:16px;bottom:16px;z-index:30;width:330px;background:rgba(10,12,18,.94);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:14px;font:12.5px/1.6 var(--mono);box-shadow:0 20px 50px -20px rgba(0,0,0,.8);overflow:hidden}
+.hud .hb{display:flex;align-items:center;gap:8px;padding:8px 12px;border-bottom:1px solid var(--line);color:var(--mute)}
+.hud .hb i{width:8px;height:8px;border-radius:50%;background:var(--red);animation:pulse 1.2s infinite}
+.hud.fin .hb i{background:var(--blue);animation:none}
+.hud .pc{margin-left:auto;color:var(--ink);font-weight:500}
+.hud button{background:none;border:1px solid var(--line);color:var(--ink);border-radius:6px;font:12px var(--mono);padding:0 8px;min-height:28px;cursor:pointer}
+.hud button:hover{border-color:var(--red)}
+.hud ol{list-style:none;margin:0;padding:8px 12px 10px;height:calc(3 * 1.6em + 18px);overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end}
+.hud li{flex:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--dim)}
+.hud li:last-child{color:var(--ink)}
+.hud li.r::before{content:"› ";color:var(--red)}
+.hud li.k::before{content:"✓ ";color:var(--blue2)}
+.hud .pb{height:2px;background:var(--line)}.hud .pb i{display:block;height:100%;width:0;background:var(--red);transition:width .5s}
+@media(max-width:700px){.hud{left:10px;right:10px;bottom:10px;width:auto}.hud ol{height:calc(1.6em + 18px)}body{padding-bottom:96px}}
+
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.ln{opacity:1}}
 </style>
-<script>
-document.addEventListener('DOMContentLoaded',()=>{
-  const obs = new IntersectionObserver(els=>els.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible')}),{threshold:0.1});
-  document.querySelectorAll('section').forEach(s=>{s.classList.add('fade-up');obs.observe(s);});
-});
-</script>
 </head>
-<body class="font-body-base text-body-base antialiased selection:bg-primary-container selection:text-white">
-<!-- TopNavBar Component -->
-<nav class="fixed top-0 w-full z-50 bg-surface/60 backdrop-blur-md border-b border-outline-variant transition-all duration-300">
-<div class="flex justify-between items-center max-w-container-max mx-auto px-gutter py-4">
-<div class="text-headline-md font-headline-md font-bold text-primary-container">
-                AA
-            </div>
-<div class="hidden md:flex gap-8 items-center">
-<a class="font-label-mono text-label-mono uppercase tracking-wider text-on-surface-variant hover:text-primary-container transition-colors duration-300" href="#about">About</a>
-<a class="font-label-mono text-label-mono uppercase tracking-wider text-on-surface-variant hover:text-primary-container transition-colors duration-300" href="#education">Education</a>
-<a class="font-label-mono text-label-mono uppercase tracking-wider text-on-surface-variant hover:text-primary-container transition-colors duration-300" href="#skills">Skills</a>
-<a class="font-label-mono text-label-mono uppercase tracking-wider text-on-surface-variant hover:text-primary-container transition-colors duration-300" href="#projects">Projects</a>
-<a class="font-label-mono text-label-mono uppercase tracking-wider text-on-surface-variant hover:text-primary-container transition-colors duration-300" href="#coding">Coding</a>
-<a class="font-label-mono text-label-mono uppercase tracking-wider text-on-surface-variant hover:text-primary-container transition-colors duration-300" href="#achievements">Achievements</a>
-<a class="font-label-mono text-label-mono uppercase tracking-wider text-on-surface-variant hover:text-primary-container transition-colors duration-300" href="#contact">Contact</a>
-</div>
-<button class="hidden md:block font-label-mono text-label-mono uppercase tracking-wider px-6 py-2 border border-primary-container text-primary-container hover:bg-primary-container hover:text-white transition-all duration-300 rounded hover:scale-95">
-                Resume
-            </button>
-<!-- Mobile Menu Toggle -->
-<button id="mobileMenuBtn" class="md:hidden text-primary-container">
-<span class="material-symbols-outlined">menu</span>
-</button>
-</div>
-<!-- Mobile Menu Dropdown -->
-<div id="mobileMenu" class="hidden flex-col bg-surface-container absolute top-full left-0 w-full shadow-lg border-b border-outline-variant/30 py-4 px-6 md:hidden">
-<a class="py-3 border-b border-outline-variant/20 font-label-mono text-label-mono uppercase tracking-wider text-on-surface-variant hover:text-primary-container transition-colors duration-300" href="#about" onclick="toggleMobileMenu()">About</a>
-<a class="py-3 border-b border-outline-variant/20 font-label-mono text-label-mono uppercase tracking-wider text-on-surface-variant hover:text-primary-container transition-colors duration-300" href="#education" onclick="toggleMobileMenu()">Education</a>
-<a class="py-3 border-b border-outline-variant/20 font-label-mono text-label-mono uppercase tracking-wider text-on-surface-variant hover:text-primary-container transition-colors duration-300" href="#skills" onclick="toggleMobileMenu()">Skills</a>
-<a class="py-3 border-b border-outline-variant/20 font-label-mono text-label-mono uppercase tracking-wider text-on-surface-variant hover:text-primary-container transition-colors duration-300" href="#projects" onclick="toggleMobileMenu()">Projects</a>
-<a class="py-3 border-b border-outline-variant/20 font-label-mono text-label-mono uppercase tracking-wider text-on-surface-variant hover:text-primary-container transition-colors duration-300" href="#coding" onclick="toggleMobileMenu()">Coding</a>
-<a class="py-3 border-b border-outline-variant/20 font-label-mono text-label-mono uppercase tracking-wider text-on-surface-variant hover:text-primary-container transition-colors duration-300" href="#achievements" onclick="toggleMobileMenu()">Achievements</a>
-<a class="py-3 border-b border-outline-variant/20 font-label-mono text-label-mono uppercase tracking-wider text-on-surface-variant hover:text-primary-container transition-colors duration-300" href="#contact" onclick="toggleMobileMenu()">Contact</a>
-<a class="py-3 font-label-mono text-label-mono uppercase tracking-wider text-primary-container transition-colors duration-300" href="offcampusresume.pdf" download="Aashish_Arya_Resume.pdf" onclick="toggleMobileMenu()">Resume</a>
-</div>
+<body>
+
+<nav>
+  <div class="in">
+    <a class="logo" href="#top"><i></i>Aashish Arya</a>
+    <div class="links" id="links"></div>
+    <a class="btn red" href="offcampusresume.pdf" target="_blank" rel="noopener">Resume</a>
+  </div>
+  <div class="prog"><i id="prog"></i></div>
 </nav>
-<main class="w-full flex flex-col items-center">
-<!-- Hero Section -->
-<section class="w-full min-h-screen flex items-center justify-center px-gutter pt-32 pb-section-padding hero-mesh relative overflow-hidden">
-<div class="max-w-container-max w-full flex flex-col items-start z-10">
-<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-on-surface mb-stack-md">
-                    Aashish Arya<span class="text-primary-container">.</span>
-</h1>
-<p class="font-headline-md text-headline-md text-on-surface-variant max-w-3xl mb-stack-lg">
-                    Building intelligent systems at the intersection of CS and Biology.
-                </p>
-<div class="flex flex-wrap gap-stack-md">
-<a class="px-8 py-4 bg-primary-container text-white font-label-mono text-label-mono uppercase tracking-wider rounded hover:bg-inverse-primary transition-colors duration-300" href="#projects">
-                        View Projects
-                    </a>
-<a class="px-8 py-4 border border-outline-variant text-on-surface font-label-mono text-label-mono uppercase tracking-wider rounded hover:border-primary-container hover:text-primary-container transition-colors duration-300" href="offcampusresume.pdf" download="Aashish_Arya_Resume.pdf">
-                        Download Resume
-                    </a>
-</div>
-</div>
-</section>
-<!-- About Section -->
-<section class="w-full max-w-container-max px-gutter py-section-padding border-t border-outline-variant/30 flex flex-col md:flex-row gap-stack-lg" id="about">
-<div class="md:w-1/2">
-<h2 class="font-headline-md text-headline-md text-on-surface mb-stack-md">About Me</h2>
-<p class="text-on-surface-variant">
-                    I am a B.Tech student at IIIT Delhi, specializing in Computer Science and Biosciences. I am passionate about developing robust software solutions and exploring the applications of machine learning in biological data. My approach combines rigorous engineering principles with innovative problem-solving.
-                </p>
-</div>
-<div class="md:w-1/2 grid grid-cols-2 gap-stack-md">
-<div class="bg-card-rest border border-card-rest p-6 rounded-lg">
-<div class="font-headline-md text-headline-md text-primary-container mb-2">7</div>
-<div class="font-label-mono text-label-mono uppercase text-on-surface-variant">CGPA</div>
-</div>
-<div class="bg-card-rest border border-card-rest p-6 rounded-lg">
-<div class="font-headline-md text-headline-md text-primary-container mb-2">6+</div>
-<div class="font-label-mono text-label-mono uppercase text-on-surface-variant">Projects</div>
-</div>
-<div class="bg-card-rest border border-card-rest p-6 rounded-lg">
-<div class="font-headline-md text-headline-md text-primary-container mb-2">3+</div>
-<div class="font-label-mono text-label-mono uppercase text-on-surface-variant">Languages</div>
-</div>
-<div class="bg-card-rest border border-card-rest p-6 rounded-lg">
-<div class="font-headline-md text-headline-md text-primary-container mb-2">2024</div>
-<div class="font-label-mono text-label-mono uppercase text-on-surface-variant">Batch</div>
-</div>
-</div>
-</section>
-<!-- Education Section -->
-<section class="w-full max-w-container-max px-gutter py-section-padding border-t border-outline-variant/30" id="education">
-<h2 class="font-headline-md text-headline-md text-on-surface mb-stack-lg">Education</h2>
-<div class="relative pl-8 timeline-line space-y-stack-lg">
-<!-- IIITD -->
-<div class="relative z-10">
-<div class="absolute -left-[37px] top-1 w-4 h-4 rounded-full bg-primary-container"></div>
-<h3 class="font-headline-md text-headline-md text-on-surface text-2xl">IIIT Delhi</h3>
-<p class="text-primary-container font-label-mono text-label-mono uppercase mb-2">Current</p>
-<p class="text-on-surface-variant">B.Tech CS+Biosciences • CGPA 7</p>
-</div>
-<!-- DPS -->
-<div class="relative z-10">
-<div class="absolute -left-[37px] top-1 w-4 h-4 rounded-full bg-primary-container"></div>
-<h3 class="font-headline-md text-headline-md text-on-surface text-2xl">DPS RK Puram</h3>
-<p class="text-primary-container font-label-mono text-label-mono uppercase mb-2">Class XII</p>
-<p class="text-on-surface-variant">Score: 90.8%</p>
-</div>
-<!-- DAV -->
-<div class="relative z-10">
-<div class="absolute -left-[37px] top-1 w-4 h-4 rounded-full bg-primary-container"></div>
-<h3 class="font-headline-md text-headline-md text-on-surface text-2xl">DAV Public School</h3>
-<p class="text-primary-container font-label-mono text-label-mono uppercase mb-2">Class X</p>
-<p class="text-on-surface-variant">Score: 94.4%</p>
-</div>
-</div>
-</section>
-<!-- Skills Section -->
-<section class="w-full max-w-container-max px-gutter py-section-padding border-t border-outline-variant/30" id="skills">
-<h2 class="font-headline-md text-headline-md text-on-surface mb-stack-lg">Skills &amp; Expertise</h2>
-<div class="grid grid-cols-1 md:grid-cols-2 gap-stack-lg">
-<div class="space-y-stack-md">
-<h3 class="font-label-mono text-label-mono uppercase text-on-surface-variant">Core Expertise</h3>
-<div class="flex flex-wrap gap-2">
-<span class="px-4 py-2 bg-surface-container-high rounded border border-transparent hover:border-primary-container transition-colors duration-300">DSA</span>
-<span class="px-4 py-2 bg-surface-container-high rounded border border-transparent hover:border-primary-container transition-colors duration-300">ML</span>
-<span class="px-4 py-2 bg-surface-container-high rounded border border-transparent hover:border-primary-container transition-colors duration-300">OOP</span>
-<span class="px-4 py-2 bg-surface-container-high rounded border border-transparent hover:border-primary-container transition-colors duration-300">OS</span>
-<span class="px-4 py-2 bg-surface-container-high rounded border border-transparent hover:border-primary-container transition-colors duration-300">DBMS</span>
-</div>
-</div>
-<div class="space-y-stack-md">
-<h3 class="font-label-mono text-label-mono uppercase text-on-surface-variant">Languages</h3>
-<div class="flex flex-wrap gap-2">
-<span class="px-4 py-2 bg-surface-container-high rounded border border-transparent hover:border-primary-container transition-colors duration-300">C++</span>
-<span class="px-4 py-2 bg-surface-container-high rounded border border-transparent hover:border-primary-container transition-colors duration-300">Python</span>
-<span class="px-4 py-2 bg-surface-container-high rounded border border-transparent hover:border-primary-container transition-colors duration-300">Java</span>
-<span class="px-4 py-2 bg-surface-container-high rounded border border-transparent hover:border-primary-container transition-colors duration-300">SQL</span>
-</div>
-</div>
-<div class="space-y-stack-md md:col-span-2">
-<h3 class="font-label-mono text-label-mono uppercase text-on-surface-variant">Frameworks &amp; Tools</h3>
-<div class="flex flex-wrap gap-2">
-<span class="px-4 py-2 bg-surface-container-high rounded border border-transparent hover:border-primary-container transition-colors duration-300">NumPy</span>
-<span class="px-4 py-2 bg-surface-container-high rounded border border-transparent hover:border-primary-container transition-colors duration-300">Pandas</span>
-<span class="px-4 py-2 bg-surface-container-high rounded border border-transparent hover:border-primary-container transition-colors duration-300">Scikit-Learn</span>
-<span class="px-4 py-2 bg-surface-container-high rounded border border-transparent hover:border-primary-container transition-colors duration-300">Git</span>
-<span class="px-4 py-2 bg-surface-container-high rounded border border-transparent hover:border-primary-container transition-colors duration-300">Linux</span>
-</div>
-</div>
-</div>
-</section>
-<!-- Projects Section -->
-<section class="w-full max-w-container-max px-gutter py-section-padding border-t border-outline-variant/30" id="projects">
-<h2 class="font-headline-md text-headline-md text-on-surface mb-stack-lg">Selected Projects</h2>
-<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-<!-- Project 1 (New Top) -->
-<div class="bg-card-rest border border-card-rest p-8 rounded-lg project-card transition-all duration-300 flex flex-col h-full cursor-pointer">
-<div class="flex justify-between items-start mb-4">
-<span class="material-symbols-outlined text-primary-container text-3xl">medical_services</span>
-<span class="font-label-mono text-label-mono text-on-surface-variant uppercase">Python / ML</span>
-</div>
-<h3 class="font-headline-md text-headline-md text-on-surface text-2xl mb-3 transition-transform duration-300">DermAssist</h3>
-<p class="text-on-surface-variant flex-grow mb-2">An interpretable skin lesion classification pipeline using pretrained CNN embeddings, classical statistical classifiers, and explainable AI techniques.</p>
-<p style="color:#FF6200;font-weight:700;font-size:14px">Explainable AI</p>
-<div class="flex flex-wrap gap-2 mt-3"><span class="px-3 py-1 rounded text-sm" style="color:#A0A8C0;border:1px solid #1E2130;background:#1A1D28">Python</span><span class="px-3 py-1 rounded text-sm" style="color:#A0A8C0;border:1px solid #1E2130;background:#1A1D28">CNN</span><span class="px-3 py-1 rounded text-sm" style="color:#A0A8C0;border:1px solid #1E2130;background:#1A1D28">Machine Learning</span></div>
-<a href="https://github.com/aasheeeeesh/DermAssist" target="_blank" class="mt-4 font-label-mono text-label-mono uppercase" style="color:#FF6200;font-size:12px;display:block">View on GitHub &rarr;</a>
-</div>
-<!-- Project 2 -->
-<div class="bg-card-rest border border-card-rest p-8 rounded-lg project-card transition-all duration-300 flex flex-col h-full cursor-pointer">
-<div class="flex justify-between items-start mb-4">
-<span class="material-symbols-outlined text-primary-container text-3xl">code</span>
-<span class="font-label-mono text-label-mono text-on-surface-variant uppercase">Java / MariaDB</span>
-</div>
-<h3 class="font-headline-md text-headline-md text-on-surface text-2xl mb-3 transition-transform duration-300">ERP System</h3>
-<p class="text-on-surface-variant flex-grow mb-2">A comprehensive ERP with RBAC for 3 user roles. Two-database MariaDB architecture, 40% faster enrollment processing.</p>
-<p style="color:#FF6200;font-weight:700;font-size:14px">40% faster enrollment</p>
-<div class="flex flex-wrap gap-2 mt-3"><span class="px-3 py-1 rounded text-sm" style="color:#A0A8C0;border:1px solid #1E2130;background:#1A1D28">Java</span><span class="px-3 py-1 rounded text-sm" style="color:#A0A8C0;border:1px solid #1E2130;background:#1A1D28">MariaDB</span><span class="px-3 py-1 rounded text-sm" style="color:#A0A8C0;border:1px solid #1E2130;background:#1A1D28">RBAC</span></div>
-<a href="https://github.com/aasheeeeesh/FullStack_ERP" target="_blank" class="mt-4 font-label-mono text-label-mono uppercase" style="color:#FF6200;font-size:12px;display:block">View on GitHub &rarr;</a>
-</div>
-<!-- Project 3 -->
-<div class="bg-card-rest border border-card-rest p-8 rounded-lg project-card transition-all duration-300 flex flex-col h-full cursor-pointer">
-<div class="flex justify-between items-start mb-4">
-<span class="material-symbols-outlined text-primary-container text-3xl">sports_basketball</span>
-<span class="font-label-mono text-label-mono text-on-surface-variant uppercase">Python / ML</span>
-</div>
-<h3 class="font-headline-md text-headline-md text-on-surface text-2xl mb-3 transition-transform duration-300">NBA Playing Time Prediction Model</h3>
-<p class="text-on-surface-variant flex-grow mb-2">ML pipeline forecasting court minutes, integrating custom feature engineering, Bayesian optimization (Hyperopt), and stacked ensemble regressors.</p>
-<p style="color:#FF6200;font-weight:700;font-size:14px">94.20% R² Score</p>
-<div class="flex flex-wrap gap-2 mt-3"><span class="px-3 py-1 rounded text-sm" style="color:#A0A8C0;border:1px solid #1E2130;background:#1A1D28">Python</span><span class="px-3 py-1 rounded text-sm" style="color:#A0A8C0;border:1px solid #1E2130;background:#1A1D28">Machine Learning</span><span class="px-3 py-1 rounded text-sm" style="color:#A0A8C0;border:1px solid #1E2130;background:#1A1D28">Scikit-Learn</span><span class="px-3 py-1 rounded text-sm" style="color:#A0A8C0;border:1px solid #1E2130;background:#1A1D28">Hyperopt</span></div>
-<a href="https://github.com/aasheeeeesh/NBA-model" target="_blank" class="mt-4 font-label-mono" style="color:#FF6200;font-size:12px;display:block">View on GitHub →</a>
-</div>
-<!-- Project 4 -->
-<div class="bg-card-rest border border-card-rest p-8 rounded-lg project-card transition-all duration-300 flex flex-col h-full cursor-pointer">
-<div class="flex justify-between items-start mb-4">
-<span class="material-symbols-outlined text-primary-container text-3xl">memory</span>
-<span class="font-label-mono text-label-mono text-on-surface-variant uppercase">Python</span>
-</div>
-<h3 class="font-headline-md text-headline-md text-on-surface text-2xl mb-3 transition-transform duration-300">RISC-V Assembler</h3>
-<p class="text-on-surface-variant flex-grow mb-2">Two-pass assembler for custom ISA with 25+ instructions. Functional simulator with PC, registers, virtual memory.</p>
-<p style="color:#FF6200;font-weight:700;font-size:14px">100% Syntax Error Detection</p>
-<div class="flex flex-wrap gap-2 mt-3"><span class="px-3 py-1 rounded text-sm" style="color:#A0A8C0;border:1px solid #1E2130;background:#1A1D28">Python</span><span class="px-3 py-1 rounded text-sm" style="color:#A0A8C0;border:1px solid #1E2130;background:#1A1D28">Computer Architecture</span></div>
-<a href="https://github.com/aasheeeeesh/CO_Project_Assembler_Simulator" target="_blank" class="mt-4 font-label-mono" style="color:#FF6200;font-size:12px;display:block">View on GitHub →</a>
-</div>
-<!-- Project 5 -->
-<div class="bg-card-rest border border-card-rest p-8 rounded-lg project-card transition-all duration-300 flex flex-col h-full cursor-pointer">
-<div class="flex justify-between items-start mb-4">
-<span class="material-symbols-outlined text-primary-container text-3xl">biotech</span>
-<span class="font-label-mono text-label-mono text-on-surface-variant uppercase">Bioinformatics</span>
-</div>
-<h3 class="font-headline-md text-headline-md text-on-surface text-2xl mb-3 transition-transform duration-300">Protein Docking Pipeline</h3>
-<p class="text-on-surface-variant flex-grow mb-2">Structural bioinformatics pipeline: DQ2.5/glia gamma5 complex via molecular docking and 10ns MD simulations.</p>
-<div class="flex flex-wrap gap-2 mt-3"><span class="px-3 py-1 rounded text-sm" style="color:#A0A8C0;border:1px solid #1E2130;background:#1A1D28">Molecular Docking</span><span class="px-3 py-1 rounded text-sm" style="color:#A0A8C0;border:1px solid #1E2130;background:#1A1D28">Molecular Dynamics</span></div>
-<a href="https://github.com/aasheeeeesh/protein_docking" target="_blank" class="mt-4 font-label-mono" style="color:#FF6200;font-size:12px;display:block">View on GitHub →</a>
-</div>
-<!-- Project 6 -->
-<div class="bg-card-rest border border-card-rest p-8 rounded-lg project-card transition-all duration-300 flex flex-col h-full cursor-pointer">
-<div class="flex justify-between items-start mb-4"><span class="material-symbols-outlined text-primary-container text-3xl">account_balance</span><span class="font-label-mono text-label-mono text-on-surface-variant uppercase">React / Node.js</span></div>
-<h3 class="font-headline-md text-headline-md text-on-surface mb-3" style="font-size:22px">Campus Financial Operations System</h3>
-<p class="text-on-surface-variant flex-grow mb-2">A role-based university budget ERP. Enforce budget policies using SQL triggers.</p>
-<p style="color:#FF6200;font-weight:700;font-size:14px">Full Stack</p>
-<div class="flex flex-wrap gap-2 mt-3"><span class="px-3 py-1 rounded text-sm" style="color:#A0A8C0;border:1px solid #1E2130;background:#1A1D28">React</span><span class="px-3 py-1 rounded text-sm" style="color:#A0A8C0;border:1px solid #1E2130;background:#1A1D28">Node.js</span><span class="px-3 py-1 rounded text-sm" style="color:#A0A8C0;border:1px solid #1E2130;background:#1A1D28">SQL Triggers</span></div>
-<a href="https://github.com/aasheeeeesh/campus-financial-operations-system" target="_blank" class="mt-4 font-label-mono" style="color:#FF6200;font-size:12px;display:block">View on GitHub &rarr;</a>
-</div>
-</div>
-</section>
 
-<!-- CODING PROFILES -->
-<section class="w-full max-w-container-max px-gutter py-section-padding border-t border-outline-variant/30" id="coding">
-<p class="font-label-mono text-label-mono uppercase tracking-widest mb-2" style="color:#FF6200">&mdash; COMPETITIVE PROGRAMMING</p>
-<h2 class="font-headline-md text-headline-md text-on-surface mb-stack-lg" style="font-size:32px">Coding Profiles</h2>
-<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-<div class="bg-card-rest border border-card-rest p-8 rounded-lg project-card transition-all duration-300">
-<div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:12px">
-<span style="font-size:1.8rem">&#128200;</span>
-<a href="https://leetcode.com/u/aasheeeshh" target="_blank" class="font-label-mono" style="color:#FF6200;font-size:11px">aasheeeshh &rarr;</a>
-</div>
-<h3 class="font-headline-md text-on-surface" style="font-size:20px;margin-bottom:4px">LeetCode</h3>
-<p class="font-label-mono" style="color:#FF6200;font-size:28px;font-weight:700;margin:8px 0">249</p>
-<p class="text-on-surface-variant" style="font-size:13px">Problems Solved</p>
-</div>
-<div class="bg-card-rest border border-card-rest p-8 rounded-lg project-card transition-all duration-300">
-<div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:12px">
-<span style="font-size:1.8rem">&#9889;</span>
-<a href="https://codeforces.com/profile/aasheeshhh" target="_blank" class="font-label-mono" style="color:#FF6200;font-size:11px">aasheeshhh &rarr;</a>
-</div>
-<h3 class="font-headline-md text-on-surface" style="font-size:20px;margin-bottom:4px">Codeforces</h3>
-<p class="font-label-mono" style="color:#FF6200;font-size:28px;font-weight:700;margin:8px 0">1182</p>
-<p class="text-on-surface-variant" style="font-size:13px">Rating &bull; 11 Contests</p>
-</div>
-</div>
-<div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-6">
-<div class="bg-card-rest border border-card-rest p-4 rounded-lg" style="text-align:center">
-<p class="font-label-mono" style="color:#FF6200;font-size:24px;font-weight:700">333</p>
-<p class="text-on-surface-variant" style="font-size:12px;margin-top:4px">Total Solved</p>
-</div>
-<div class="bg-card-rest border border-card-rest p-4 rounded-lg" style="text-align:center">
-<p class="font-label-mono" style="color:#FF6200;font-size:24px;font-weight:700">59</p>
-<p class="text-on-surface-variant" style="font-size:12px;margin-top:4px">Max Streak</p>
-</div>
-<div class="bg-card-rest border border-card-rest p-4 rounded-lg" style="text-align:center">
-<p class="font-label-mono" style="color:#FF6200;font-size:24px;font-weight:700">152</p>
-<p class="text-on-surface-variant" style="font-size:12px;margin-top:4px">Total Active Days</p>
-</div>
-<div class="bg-card-rest border border-card-rest p-4 rounded-lg" style="text-align:center">
-<p class="font-label-mono" style="color:#FF6200;font-size:24px;font-weight:700">1189</p>
-<p class="text-on-surface-variant" style="font-size:12px;margin-top:4px">Max CF Rating</p>
-</div>
-</div>
-<div style="margin-top:20px;text-align:center">
-<a href="https://codolio.com/profile/aasheeesh" target="_blank" class="font-label-mono text-label-mono uppercase" style="color:#FF6200;border:1.5px solid #FF6200;padding:10px 24px;border-radius:6px;font-size:12px;display:inline-block;transition:all 0.2s ease">View Full Codolio Profile &rarr;</a>
-</div>
-</section>
-<!-- ACHIEVEMENTS -->
-<section class="w-full max-w-container-max px-gutter py-section-padding border-t border-outline-variant/30" id="achievements">
-<p class="font-label-mono text-label-mono uppercase tracking-widest mb-2" style="color:#FF6200">&#8212; ACHIEVEMENTS</p>
-<h2 class="font-headline-md text-headline-md text-on-surface mb-stack-lg" style="font-size:32px">Recognition &amp; Certifications</h2>
-<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-<div class="bg-card-rest border border-card-rest p-8 rounded-lg project-card transition-all duration-300 flex flex-col h-full">
-<div style="color:#FF6200;font-size:2rem;margin-bottom:12px">&#128187;</div>
-<h3 class="font-headline-md text-on-surface" style="font-size:20px;margin-bottom:8px">GitHub Foundations</h3>
-<p class="font-label-mono text-label-mono uppercase" style="color:#FF6200;font-size:11px;margin-bottom:8px">GitHub &bull; May 2026</p>
-<p class="text-on-surface-variant flex-grow" style="font-size:15px">Core concepts of Git, GitHub, repositories, commits, branches, and collaboration workflows.</p>
-<button onclick="openCertModal(['github_foundations_certificate.pdf', 'github_foundations_certificate2.pdf'], 'GitHub Foundations')" class="mt-4 px-4 py-2 border border-primary-container text-primary-container font-label-mono text-sm uppercase rounded hover:bg-primary-container hover:text-white transition-colors self-start">View Certificate</button>
-</div>
-<div class="bg-card-rest border border-card-rest p-8 rounded-lg project-card transition-all duration-300 flex flex-col h-full">
-<div style="color:#FF6200;font-size:2rem;margin-bottom:12px">&#129302;</div>
-<h3 class="font-headline-md text-on-surface" style="font-size:20px;margin-bottom:8px">Anthropic Claude Certifications</h3>
-<p class="font-label-mono text-label-mono uppercase" style="color:#FF6200;font-size:11px;margin-bottom:8px">Anthropic &bull; May 2026</p>
-<p class="text-on-surface-variant flex-grow" style="font-size:15px">Comprehensive training on using Claude for advanced software engineering tasks, AI-assisted development, and prompt engineering best practices.</p>
-<button onclick="openCertModal(['claude1.png', 'claude_code_Cert.png'], 'Anthropic Claude Certifications')" class="mt-4 px-4 py-2 border border-primary-container text-primary-container font-label-mono text-sm uppercase rounded hover:bg-primary-container hover:text-white transition-colors self-start">View Certificates</button>
-</div>
-<div class="bg-card-rest border border-card-rest p-8 rounded-lg project-card transition-all duration-300 flex flex-col h-full">
-<div style="color:#FF6200;font-size:2rem;margin-bottom:12px">&#128188;</div>
-<h3 class="font-headline-md text-on-surface" style="font-size:20px;margin-bottom:8px">Accenture Software Engineering Simulation</h3>
-<p class="font-label-mono text-label-mono uppercase" style="color:#FF6200;font-size:11px;margin-bottom:8px">Accenture via Forage &bull; July 2025</p>
-<p class="text-on-surface-variant flex-grow" style="font-size:15px">Industry tasks covering architecture, security, programming, testing, and Agile development.</p>
-<button onclick="openCertModal(['accenture.png'], 'Accenture Software Engineering Simulation')" class="mt-4 px-4 py-2 border border-primary-container text-primary-container font-label-mono text-sm uppercase rounded hover:bg-primary-container hover:text-white transition-colors self-start">View Certificate</button>
-</div>
-<div class="bg-card-rest border border-card-rest p-8 rounded-lg project-card transition-all duration-300 flex flex-col h-full">
-<div style="color:#FF6200;font-size:2rem;margin-bottom:12px">&#128200;</div>
-<h3 class="font-headline-md text-on-surface" style="font-size:20px;margin-bottom:8px">Feature Engineering Certification</h3>
-<p class="font-label-mono text-label-mono uppercase" style="color:#FF6200;font-size:11px;margin-bottom:8px">Kaggle &bull; August 2025</p>
-<p class="text-on-surface-variant flex-grow" style="font-size:15px">Proficiency in feature creation, preprocessing, and optimization to improve ML model performance.</p>
-<button onclick="openCertModal(['Aashish%20Arya%20-%20Feature%20Engineering.png'], 'Feature Engineering Certification')" class="mt-4 px-4 py-2 border border-primary-container text-primary-container font-label-mono text-sm uppercase rounded hover:bg-primary-container hover:text-white transition-colors self-start">View Certificate</button>
-</div>
-</div>
-</section>
-
-<!-- INTERESTS -->
-<section class="w-full max-w-container-max px-gutter py-section-padding border-t border-outline-variant/30" id="interests">
-<p class="font-label-mono text-label-mono uppercase tracking-widest mb-2" style="color:#FF6200">&mdash; BEYOND CODE</p>
-<h2 class="font-headline-md text-headline-md text-on-surface mb-stack-lg" style="font-size:32px">Interests</h2>
-<div style="display:flex;flex-wrap:wrap;gap:16px">
-<div class="bg-card-rest border border-card-rest p-6 rounded-lg project-card transition-all duration-300" style="min-width:140px;text-align:center">
-<div style="font-size:2rem;margin-bottom:8px">&#128187;</div>
-<p class="font-label-mono text-label-mono uppercase" style="color:#A0A8C0;font-size:12px">Competitive Programming</p>
-</div>
-<div class="bg-card-rest border border-card-rest p-6 rounded-lg project-card transition-all duration-300" style="min-width:140px;text-align:center">
-<div style="font-size:2rem;margin-bottom:8px">&#129302;</div>
-<p class="font-label-mono text-label-mono uppercase" style="color:#A0A8C0;font-size:12px">Machine Learning</p>
-</div>
-<div class="bg-card-rest border border-card-rest p-6 rounded-lg project-card transition-all duration-300" style="min-width:140px;text-align:center">
-<div style="font-size:2rem;margin-bottom:8px">&#127757;</div>
-<p class="font-label-mono text-label-mono uppercase" style="color:#A0A8C0;font-size:12px">Open Source</p>
-</div>
-<div class="bg-card-rest border border-card-rest p-6 rounded-lg project-card transition-all duration-300" style="min-width:140px;text-align:center">
-<div style="font-size:2rem;margin-bottom:8px">&#128200;</div>
-<p class="font-label-mono text-label-mono uppercase" style="color:#A0A8C0;font-size:12px">Data Science</p>
-</div>
-<div class="bg-card-rest border border-card-rest p-6 rounded-lg project-card transition-all duration-300" style="min-width:140px;text-align:center">
-<div style="font-size:2rem;margin-bottom:8px">&#129516;</div>
-<p class="font-label-mono text-label-mono uppercase" style="color:#A0A8C0;font-size:12px">Bioinformatics</p>
-</div>
-</div>
-</section>
-</main>
-<!-- Footer Component -->
-<footer class="bg-surface-container-lowest w-full py-section-padding border-t border-outline-variant flex flex-col items-center justify-center space-y-stack-lg" id="contact">
-<div class="text-primary font-display-lg-mobile">
-            AA
-        </div>
-<div class="flex gap-8">
-<a class="text-on-surface-variant hover:text-primary-container hover:drop-shadow-[0_0_15px_rgba(255,98,0,0.4)] transition-all duration-300 hover:scale-110 font-label-mono text-label-mono uppercase" href="https://github.com/aasheeeeesh" target="_blank">
-                GitHub
-            </a>
-<a class="text-on-surface-variant hover:text-primary-container hover:drop-shadow-[0_0_15px_rgba(255,98,0,0.4)] transition-all duration-300 hover:scale-110 font-label-mono text-label-mono uppercase" href="https://linkedin.com/in/aashish-arya-44b464313/" target="_blank">
-                LinkedIn
-            </a>
-<a class="text-on-surface-variant hover:text-primary-container hover:drop-shadow-[0_0_15px_rgba(255,98,0,0.4)] transition-all duration-300 hover:scale-110 font-label-mono text-label-mono uppercase" href="https://leetcode.com/u/aasheeeshh" target="_blank">LeetCode</a>
-<a class="text-on-surface-variant hover:text-primary-container hover:drop-shadow-[0_0_15px_rgba(255,98,0,0.4)] transition-all duration-300 hover:scale-110 font-label-mono text-label-mono uppercase" href="https://codolio.com/profile/aasheeesh" target="_blank">Codolio</a>
-<a class="text-on-surface-variant hover:text-primary-container hover:drop-shadow-[0_0_15px_rgba(255,98,0,0.4)] transition-all duration-300 hover:scale-110 font-label-mono text-label-mono uppercase" href="mailto:aashish24011@iiitd.ac.in">
-                Email
-            </a>
-</div>
-<button onclick="navigator.clipboard.writeText('aashish24011@iiitd.ac.in'); let btn = this; let originalText = btn.innerText; btn.innerText = 'COPIED!'; setTimeout(() => btn.innerText = originalText, 2000);" class="px-6 py-3 border border-outline-variant text-on-surface font-label-mono text-label-mono uppercase hover:border-primary-container hover:text-primary-container transition-colors duration-300 rounded">
-            Copy Email
-        </button>
-<p class="font-body-base text-body-base text-on-surface-variant/50">
-            © 2026 Aashish Arya &middot; Built with passion &middot; IIIT Delhi
-        </p>
-</footer>
-
-<!-- Certificate Modal -->
-<div id="certModal" class="fixed inset-0 z-[100] hidden items-center justify-center bg-black/80 backdrop-blur-sm transition-opacity duration-300 opacity-0">
-  <div class="relative w-11/12 max-w-5xl h-[85vh] bg-surface-container-high rounded-xl border border-outline-variant flex flex-col overflow-hidden shadow-2xl">
-    <!-- Header -->
-    <div class="flex justify-between items-center p-4 border-b border-outline-variant bg-surface-container">
-      <h3 id="certModalTitle" class="font-headline-md text-on-surface text-xl">Certificate</h3>
-      <button onclick="closeCertModal()" class="text-on-surface-variant hover:text-error transition-colors flex items-center justify-center w-8 h-8 rounded-full hover:bg-surface-container-highest">
-        <span class="material-symbols-outlined text-2xl">close</span>
-      </button>
+<header class="band grid-bg" id="top">
+  <div class="glow b"></div><div class="glow"></div>
+  <div class="wrap hero">
+    <div>
+      <h1>Aashish Arya <span>builds intelligent systems where CS meets biology.</span></h1>
+      <p class="lede">B.Tech in Computer Science and Biosciences at IIIT Delhi. I ship retrieval systems, ML pipelines and voice tools, and I back them with numbers.</p>
+      <div class="cta">
+        <a class="btn red" href="#projects">See the builds</a>
+        <a class="btn" href="offcampusresume.pdf" target="_blank" rel="noopener">Download resume</a>
+      </div>
+      <div class="who"><span><b>IIIT Delhi</b> · 2024 batch</span><span><b>Codeforces</b> max 1189</span><span><b>9</b> projects shipped</span></div>
     </div>
-    <!-- Content -->
-    <div class="flex-1 w-full h-full bg-[#0A0B0D] relative flex items-center justify-center p-4 group">
-      <button id="certPrevBtn" onclick="prevCert()" class="absolute left-4 z-10 p-2 bg-surface/80 rounded-full hover:bg-primary-container hover:text-white hidden transition-colors shadow-lg"><span class="material-symbols-outlined">chevron_left</span></button>
-      <iframe id="certModalFrame" class="w-full h-full border-none rounded bg-white hidden" src=""></iframe>
-      <img id="certModalImage" class="max-w-full max-h-full object-contain hidden rounded" src="" alt="Certificate" />
-      <button id="certNextBtn" onclick="nextCert()" class="absolute right-4 z-10 p-2 bg-surface/80 rounded-full hover:bg-primary-container hover:text-white hidden transition-colors shadow-lg"><span class="material-symbols-outlined">chevron_right</span></button>
-    </div>
-    <!-- Indicators -->
-    <div id="certIndicators" class="flex justify-center gap-2 p-3 bg-surface-container border-t border-outline-variant hidden">
+    <div>
+      <div class="con" aria-label="An agent's build log of this portfolio">
+        <div class="bar"><i></i><i></i><i></i><span>agent · build-portfolio</span><button id="replay" type="button">Replay</button></div>
+        <div class="run" id="run"></div>
+      </div>
+      <div class="cue"><i></i>Scroll and the agent builds each section</div>
     </div>
   </div>
-</div>
+</header>
+
+<section class="band step b2" id="about" data-name="About" data-cmd="Write about.md">
+  <div class="scan"></div>
+  <div class="wrap">
+    <div class="head"><h2>Engineering first, biology close behind</h2><span class="st">about</span></div>
+    <div class="about">
+      <div class="txt u">
+        <p>I'm a B.Tech student at IIIT Delhi in Computer Science and Biosciences. I like building software that holds up, and using machine learning on messy real data, from skin lesion images to Kannada speech to the web's link graph.</p>
+        <p>My habit is to measure before claiming: an eval harness for retrieval, a held-out score for every model, and a written list of what still fails.</p>
+      </div>
+      <div class="figs">
+        <div class="u"><b data-n="7">7</b><span>CGPA at IIIT Delhi</span></div>
+        <div class="u"><b data-n="9">9</b><span>projects shipped</span></div>
+        <div class="u"><b data-n="333">333</b><span>coding problems solved</span></div>
+        <div class="u"><b data-n="4">4</b><span>certifications</span></div>
+      </div>
+    </div>
+    <div class="edu">
+      <div class="u"><small>2024 to now</small><b>IIIT Delhi</b><span>B.Tech CS + Biosciences · CGPA 7</span></div>
+      <div class="u"><small>Class XII</small><b>DPS RK Puram</b><span>90.8%</span></div>
+      <div class="u"><small>Class X</small><b>DAV Public School</b><span>94.4%</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band step grid-bg" id="projects" data-name="Projects" data-cmd="Bash gh repo list">
+  <div class="scan"></div>
+  <div class="wrap">
+    <div class="head"><h2>Nine builds, each with something to check</h2><span class="st">projects</span></div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<section class="band step b2" id="tools" data-name="Tools" data-cmd="Load tools">
+  <div class="scan"></div>
+  <div class="wrap">
+    <div class="head"><h2>Tools this agent has loaded</h2><span class="st">tools</span></div>
+    <div class="tools" id="toolset"></div>
+  </div>
+</section>
+
+<section class="band step" id="coding" data-name="Coding" data-cmd="Fetch codolio stats">
+  <div class="scan"></div>
+  <div class="wrap">
+    <div class="head"><h2>333 problems solved across LeetCode and Codeforces</h2><span class="st">coding</span></div>
+    <div class="evals">
+      <div>
+        <div id="rows"></div>
+        <p class="note">Each bar is compared with the larger figure in its pair.</p>
+      </div>
+      <div class="pf">
+        <a class="u" href="https://leetcode.com/u/aasheeeshh" target="_blank" rel="noopener"><small>LeetCode · aasheeeshh</small><b>249</b><span>problems solved</span></a>
+        <a class="u" href="https://codeforces.com/profile/aasheeshhh" target="_blank" rel="noopener"><small>Codeforces · aasheeshhh</small><b>1182</b><span>rating · 11 contests</span></a>
+        <a class="u" href="https://codolio.com/profile/aasheeesh" target="_blank" rel="noopener"><small>Codolio</small><b>152</b><span>active days</span></a>
+        <a class="u" href="https://codolio.com/profile/aasheeesh" target="_blank" rel="noopener"><small>Codolio</small><b>59</b><span>day max streak</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band step b2" id="certs" data-name="Certificates" data-cmd="Verify certificates">
+  <div class="scan"></div>
+  <div class="wrap">
+    <div class="head"><h2>Four checks passed</h2><span class="st">certificates</span></div>
+    <ul class="checks" id="checks"></ul>
+    <div class="interests u" id="interests"><span style="border:0;padding:0;color:var(--dim);font:13px var(--mono)">Beyond code:</span></div>
+  </div>
+</section>
+
+<section class="band step grid-bg" id="contact" data-name="Contact" data-cmd="Open contact channel">
+  <div class="scan"></div>
+  <div class="glow"></div>
+  <div class="wrap">
+    <div class="contact">
+      <div class="u">
+        <h2>Have a problem worth building for? <em>Let's talk.</em></h2>
+        <p class="lede">I'm happy to talk about internships, research and projects in ML, retrieval and health tech.</p>
+      </div>
+      <div class="prompt u">
+        <div class="q">contact aashish</div>
+        <div class="mail"><span id="mail">aashish24011@iiitd.ac.in</span><button class="btn red" id="copy" type="button">Copy email</button></div>
+        <div class="soc">
+          <a href="https://github.com/aasheeeeesh" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://linkedin.com/in/aashish-arya-44b464313/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://leetcode.com/u/aasheeeshh" target="_blank" rel="noopener">LeetCode</a>
+          <a href="https://codolio.com/profile/aasheeesh" target="_blank" rel="noopener">Codolio</a>
+          <a href="mailto:aashish24011@iiitd.ac.in">Email</a>
+        </div>
+      </div>
+    </div>
+    <div class="done-banner"><b id="final">○ Build in progress</b><span>© 2026 Aashish Arya · IIIT Delhi</span></div>
+  </div>
+</section>
+
+<aside class="hud" id="hud" aria-live="polite">
+  <div class="hb"><i></i>agent · build<span class="pc" id="pc">0 / 6</span><button id="all" type="button">Build all</button></div>
+  <ol id="log"></ol>
+  <div class="pb"><i id="pb"></i></div>
+</aside>
 
 <script>
-  function toggleMobileMenu() {
-      const menu = document.getElementById('mobileMenu');
-      menu.classList.toggle('hidden');
-      menu.classList.toggle('flex');
-  }
-  
-  const mobileMenuBtn = document.getElementById('mobileMenuBtn');
-  if (mobileMenuBtn) {
-      mobileMenuBtn.addEventListener('click', toggleMobileMenu);
-  }
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const gh=r=>'https://github.com/aasheeeeesh/'+r;
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  const modal = document.getElementById('certModal');
-  const modalFrame = document.getElementById('certModalFrame');
-  const modalImage = document.getElementById('certModalImage');
-  const modalTitle = document.getElementById('certModalTitle');
-  const certPrevBtn = document.getElementById('certPrevBtn');
-  const certNextBtn = document.getElementById('certNextBtn');
-  const certIndicators = document.getElementById('certIndicators');
+/* projects */
+const P=[
+  {big:1,n:'MaatuMitra Voice',k:'Health tech · Python',m:'Kannada offline',ml:'speech for ASHA workers and nurses, plus Hindi and Tamil in the browser',
+   d:"A voice-first visit recorder for India's frontline health workers. It turns a family conversation into a draft record of symptoms and medicines, reads it back, asks for voice confirmation of each critical item, and sends it to a doctor who must approve before anything is saved. Built around antibiotic use, where a missed \"not\" or a wrong dose changes the record. Synthetic demo patients only.",
+   s:['Speak with the family','Draft record with dose and days','Voice-confirm critical items','Doctor reviews and approves'],
+   t:['FastAPI','Speech recognition','Docker','Codespaces'],
+   go:[['View on GitHub',gh('maatumitra-voice')],['Watch the 3 min demo','https://youtu.be/Oc9DIaw2gTk'],['Earlier prototype',gh('MaatuMitra')]]},
+  {n:'Hybrid Search RAG',k:'Retrieval · Python',m:'76.2%',ml:'Recall@5 after reranking, up from 57.1% with BM25 alone',
+   d:'BM25 and dense BGE search fused with Reciprocal Rank Fusion, reranked by a cross-encoder, and scored by a 42-question gold-set eval harness. MRR 0.599.',
+   t:['BM25','ChromaDB','Cross-encoder','FastAPI'],go:[['View on GitHub',gh('Hybrid-Search-RAG')]]},
+  {n:'Linkflow Lab',k:'Graph algorithms · Python',m:'118M',ml:'domains from the Common Crawl web graph',
+   d:'A link-analysis site that runs PageRank, TrustRank, HITS and 19 algorithm variants on public data, with live experiments and a step-by-step graph builder.',
+   t:['PageRank','HITS','Common Crawl'],go:[['View on GitHub',gh('LinkFlow')]]},
+  {n:'NBA Playing Time Model',k:'Machine learning · Python',m:'94.20%',ml:'R² predicting minutes per game, 1.65 MAE',
+   d:'A stacked ensemble of HistGradientBoosting and Random Forest with a RidgeCV meta-learner, custom feature engineering and Hyperopt tuning.',
+   t:['Scikit-Learn','Hyperopt','Ensembles'],go:[['View on GitHub',gh('NBA-model')]]},
+  {n:'DermAssist',k:'Explainable AI · Python',m:'Interpretable',ml:'skin lesion classification',
+   d:'Pretrained CNN embeddings feed classical statistical classifiers, with explainable AI techniques showing why each prediction was made.',
+   t:['CNN','Classical ML','XAI'],go:[['View on GitHub',gh('DermAssist')]]},
+  {n:'Campus Financial Operations',k:'Full stack · React / Node.js',m:'SQL triggers',ml:'enforce budget policy in the database itself',
+   d:'A role-based financial ERP for a university, where spending rules live in the database so no client can bypass them.',
+   t:['React','Node.js','SQL'],go:[['View on GitHub',gh('campus-financial-operations-system')]]},
+  {n:'ERP System',k:'Java · MariaDB',m:'40%',ml:'faster enrollment processing',
+   d:'A full ERP with role-based access for three user roles, built on a two-database MariaDB architecture.',
+   t:['Java','MariaDB','RBAC'],go:[['View on GitHub',gh('FullStack_ERP')]]},
+  {n:'RISC-V Assembler',k:'Computer architecture · Python',m:'25+',ml:'instructions in a custom ISA',
+   d:'A two-pass assembler with full syntax error detection, plus a functional simulator with a program counter, registers and virtual memory.',
+   t:['Assembler','Simulator'],go:[['View on GitHub',gh('CO_Project_Assembler_Simulator')]]},
+  {n:'Protein Docking Pipeline',k:'Bioinformatics',m:'10 ns',ml:'molecular dynamics simulations',
+   d:'A structural bioinformatics pipeline studying the DQ2.5 / glia-gamma5 complex through molecular docking and MD simulation.',
+   t:['Docking','Molecular dynamics'],go:[['View on GitHub',gh('protein_docking')]]}
+];
+$('grid').innerHTML=P.map((p,i)=>{
+  const top=`<div class="top"><b>build ${i+1}/9</b><span>${esc(p.k)}</span></div>`;
+  const m=`<div class="m">${esc(p.m)}<small>${esc(p.ml)}</small></div>`;
+  const tags=`<div class="tags">${p.t.map(t=>`<span>${esc(t)}</span>`).join('')}</div>`;
+  const go=`<div class="go">${p.go.map(([l,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(l)} →</a>`).join('')}</div>`;
+  if(p.big) return `<article class="card big u">${top}<h3>${esc(p.n)}</h3><div class="split"><div style="display:flex;flex-direction:column;gap:14px">${m}<p>${esc(p.d)}</p></div><ol class="steps">${p.s.map(s=>`<li>${esc(s)}</li>`).join('')}</ol></div>${tags}${go}</article>`;
+  return `<article class="card u">${top}<h3>${esc(p.n)}</h3>${m}<p>${esc(p.d)}</p>${tags}${go}</article>`;
+}).join('');
 
-  let currentCertUrls = [];
-  let currentCertIndex = 0;
+/* tools */
+const T=[
+  ['Core','fundamentals',['DSA','Machine learning','OOP','Operating systems','DBMS']],
+  ['Languages','write',['Python','C++','Java','SQL','JavaScript']],
+  ['ML and data','analyse',['NumPy','Pandas','Scikit-Learn','Hyperopt','ChromaDB']],
+  ['Build and ship','deploy',['FastAPI','React','Node.js','PostgreSQL','MariaDB','Docker','Git','Linux']]
+];
+$('toolset').innerHTML=T.map(([h,s,l])=>`<div class="u"><h3>${esc(h)}</h3><small>${l.length} tools · ${esc(s)}</small><ul>${l.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('');
 
-  function updateCertDisplay() {
-    const fileUrl = currentCertUrls[currentCertIndex];
-    if (fileUrl.toLowerCase().endsWith('.png') || fileUrl.toLowerCase().endsWith('.jpg') || fileUrl.toLowerCase().endsWith('.jpeg')) {
-      modalFrame.classList.add('hidden');
-      modalImage.classList.remove('hidden');
-      modalImage.src = fileUrl;
-    } else {
-      modalImage.classList.add('hidden');
-      modalFrame.classList.remove('hidden');
-      modalFrame.src = fileUrl;
-    }
-    
-    const showNav = currentCertUrls.length > 1;
-    certPrevBtn.style.display = showNav ? 'block' : 'none';
-    certNextBtn.style.display = showNav ? 'block' : 'none';
-    
-    if (showNav) {
-      certIndicators.classList.remove('hidden');
-      certIndicators.classList.add('flex');
-      certIndicators.innerHTML = '';
-      currentCertUrls.forEach((_, idx) => {
-          const dot = document.createElement('div');
-          dot.className = `w-2.5 h-2.5 rounded-full transition-colors ${idx === currentCertIndex ? 'bg-primary-container' : 'bg-outline-variant'}`;
-          certIndicators.appendChild(dot);
-      });
-    } else {
-      certIndicators.classList.add('hidden');
-      certIndicators.classList.remove('flex');
-    }
-  }
+/* coding rows */
+const R=[['Total solved',333,333],['LeetCode solved',249,333],['CF max rating',1189,1189],['CF rating',1182,1189],['Active days',152,152],['Max streak',59,152]];
+$('rows').innerHTML=R.map(([l,v,max])=>`<div class="row u"><span>${esc(l)}</span><div class="tr"><i style="width:${(v/max*100).toFixed(1)}%"></i></div><b data-n="${v}">${v}</b></div>`).join('');
 
-  function prevCert() {
-    currentCertIndex = (currentCertIndex - 1 + currentCertUrls.length) % currentCertUrls.length;
-    updateCertDisplay();
-  }
+/* certificates */
+const tick='<svg viewBox="0 0 32 32" aria-hidden="true"><rect x="1" y="1" width="30" height="30" rx="9" fill="rgba(61,123,255,.16)" stroke="#3d7bff"/><path d="M9.5 16.5l4.5 4.5 8.5-10" fill="none" stroke="#ff2e43" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const C=[
+  ['Anthropic Claude certifications','Anthropic · May 2026','Using Claude for software engineering, AI-assisted development and prompt engineering.','claude_code_certificate2.pdf'],
+  ['GitHub Foundations','GitHub · May 2026','Git, repositories, branches and collaboration workflows.','github_foundations_certificate.pdf'],
+  ['Feature Engineering','Kaggle · August 2025','Feature creation, preprocessing and optimisation for better ML models.','Aashish Arya - Feature Engineering.png'],
+  ['Software Engineering Job Simulation','Accenture via Forage · July 2025','Architecture, security, programming, testing and Agile delivery.','accenture.png']
+];
+$('checks').innerHTML=C.map(([n,w,d,f])=>`<li class="u">${tick}<div><b>${esc(n)}</b><small>${esc(w)}</small><p>${esc(d)}</p></div><a href="${esc(encodeURI(f))}" target="_blank" rel="noopener">View</a></li>`).join('');
+$('interests').insertAdjacentHTML('beforeend',['Competitive programming','Machine learning','Open source','Data science','Bioinformatics'].map(x=>`<span>${esc(x)}</span>`).join(''));
 
-  function nextCert() {
-    currentCertIndex = (currentCertIndex + 1) % currentCertUrls.length;
-    updateCertDisplay();
-  }
+/* sections, nav, hero console */
+const S=[...document.querySelectorAll('.step')];
+const stOf=s=>s.querySelector('.st')||{};
+$('links').innerHTML=S.map(s=>`<a href="#${s.id}" data-for="${s.id}"><i></i>${esc(s.dataset.name)}</a>`).join('');
+const log=[
+  ['p','build portfolio --for "Aashish Arya"'],
+  ['','<span class="k">Read</span> offcampusresume.pdf','done'],
+  ['','<span class="k">Bash</span> gh repo list aasheeeeesh','9 builds'],
+  ['','<span class="k">Eval</span> Hybrid-Search-RAG','Recall@5 76.2%'],
+  ['','<span class="k">Eval</span> NBA-model','R² 94.20%'],
+  ['','<span class="k">Fetch</span> codeforces/aasheeshhh','max 1189'],
+  ['h','Plan · 6 sections'],
+  ['plan',S.map(s=>`<span data-for="${s.id}">${esc(s.dataset.name)}</span>`).join('')],
+  ['w','waiting for you to scroll <span class="cur"></span>']
+];
+const drawRun=()=>{$('run').innerHTML=log.map(([c,t,ok],i)=>`<div class="ln ${c}" style="--i:${i}">${c==='plan'?`<div class="plan">${t}</div>`:`<span>${t}</span>`}${ok?`<span class="ok">${ok}</span>`:''}</div>`).join('');syncPlan()};
+$('replay').addEventListener('click',()=>{$('run').innerHTML='';requestAnimationFrame(drawRun)});
 
-  function openCertModal(fileUrls, title) {
-    if (!Array.isArray(fileUrls)) {
-      fileUrls = [fileUrls];
-    }
-    currentCertUrls = fileUrls;
-    currentCertIndex = 0;
-    modalTitle.textContent = title;
-    
-    updateCertDisplay();
-    
-    modal.classList.remove('hidden');
-    modal.classList.add('flex');
-    // small delay for transition to trigger
-    setTimeout(() => {
-      modal.classList.remove('opacity-0');
-    }, 10);
-  }
+/* HUD */
+const L=$('log');
+const say=(t,c)=>{L.insertAdjacentHTML('beforeend',`<li class="${c}">${esc(t)}</li>`);while(L.children.length>6)L.firstElementChild.remove()};
+const state={};
+const mark=(id,st)=>{
+  state[id]=st;
+  document.querySelectorAll(`[data-for="${id}"]`).forEach(e=>{e.classList.remove('building','done');e.classList.add(st)});
+  const n=S.filter(s=>state[s.id]==='done').length;
+  $('pc').textContent=`${n} / ${S.length}`;
+  $('pb').style.width=(n/S.length*100)+'%';
+  if(n===S.length){$('hud').classList.add('fin');$('final').textContent='✓ Build complete · 6 / 6 sections · 0 errors';$('all').hidden=true}
+};
+const syncPlan=()=>Object.entries(state).forEach(([id,st])=>document.querySelectorAll(`.plan [data-for="${id}"]`).forEach(e=>e.classList.add(st)));
 
-  function closeCertModal() {
-    modal.classList.add('opacity-0');
-    setTimeout(() => {
-      modal.classList.add('hidden');
-      modal.classList.remove('flex');
-      modalFrame.src = '';
-      modalImage.src = '';
-    }, 300);
-  }
+const count=(el)=>{
+  const end=+el.dataset.n,t0=performance.now(),dur=900;
+  const f=t=>{const k=Math.min(1,(t-t0)/dur);el.textContent=Math.round(end*(1-(1-k)**3));if(k<1)requestAnimationFrame(f)};
+  requestAnimationFrame(f);
+};
+
+const build=(s,fast)=>{
+  if(!s.classList.contains('pending')||s.dataset.busy)return;
+  s.dataset.busy=1;
+  const us=[...s.querySelectorAll('.u')],t0=performance.now(),gap=fast?0:110;
+  s.style.setProperty('--h',s.offsetHeight+'px');
+  s.classList.add('building');mark(s.id,'building');
+  say(`${s.dataset.cmd} · ${us.length} parts`,'r');
+  const st=stOf(s);st.textContent=`building ${s.dataset.name.toLowerCase()} 0/${us.length}`;
+  us.forEach((u,i)=>setTimeout(()=>{
+    u.classList.add('on');u.querySelectorAll('[data-n]').forEach(count);
+    st.textContent=`building ${s.dataset.name.toLowerCase()} ${i+1}/${us.length}`;
+    if(i===us.length-1)setTimeout(()=>{
+      s.classList.remove('pending','building');
+      const sec=((performance.now()-t0)/1000).toFixed(1);
+      st.textContent=`✓ ${s.dataset.name.toLowerCase()} built in ${sec}s`;
+      say(`${s.dataset.name} built · ${sec}s`,'k');mark(s.id,'done');syncPlan();
+    },fast?0:450);
+  },200+i*gap));
+};
+
+drawRun();
+say('Plan ready · 6 sections queued','k');
+if(still||!('IntersectionObserver' in window)){
+  S.forEach(s=>{stOf(s).textContent=`✓ ${s.dataset.name.toLowerCase()} built`;mark(s.id,'done')});
+  syncPlan();
+}else{
+  S.forEach(s=>{
+    s.classList.add('pending');
+    s.querySelectorAll('.u [data-n]').forEach(e=>e.textContent='0');
+    stOf(s).textContent=`queued · ${s.dataset.name.toLowerCase()}`;
+  });
+  const io=new IntersectionObserver(es=>es.forEach(e=>{
+    if(!e.isIntersecting)return;
+    const i=S.indexOf(e.target);
+    S.slice(0,i).forEach(p=>build(p,true));
+    build(e.target,false);io.unobserve(e.target);
+  }),{rootMargin:'0px 0px -25% 0px',threshold:.08});
+  S.forEach(s=>io.observe(s));
+}
+$('all').addEventListener('click',()=>S.forEach(s=>build(s,true)));
+
+/* scroll progress */
+const prog=$('prog');
+const onScroll=()=>{const h=document.documentElement.scrollHeight-innerHeight;prog.style.width=(h>0?scrollY/h*100:100)+'%'};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+/* copy email */
+const cp=$('copy');
+cp.addEventListener('click',async()=>{
+  try{await navigator.clipboard.writeText($('mail').textContent);cp.textContent='Copied'}
+  catch(e){cp.textContent='Select and copy'}
+  setTimeout(()=>cp.textContent='Copy email',2000);
+});
+}
 </script>
-</body></html>
+</body>
+</html>
