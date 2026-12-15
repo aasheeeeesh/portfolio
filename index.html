@@ -247,7 +247,7 @@ nav .in{display:flex;align-items:center;gap:16px;padding:12px max(5vw,16px)}
         <a class="btn red" href="#projects">See the builds</a>
         <a class="btn" href="offcampusresume.pdf" target="_blank" rel="noopener">Download resume</a>
       </div>
-      <div class="who"><span><b>IIIT Delhi</b> · 2024 batch</span><span><b>Codeforces</b> max 1189</span><span><b>9</b> projects shipped</span></div>
+      <div class="who"><span><b>IIIT Delhi</b> · 2024 batch</span><span><b>Codeforces</b> max 1189</span><span><b>9</b> projects shipped</span><span>Open to <b>SDE and AI/ML internships</b> · May 2027</span></div>
     </div>
     <div>
       <div class="con" aria-label="An agent's build log of this portfolio">
@@ -271,7 +271,7 @@ nav .in{display:flex;align-items:center;gap:16px;padding:12px max(5vw,16px)}
       <div class="figs">
         <div class="u"><b data-n="7">7</b><span>CGPA at IIIT Delhi</span></div>
         <div class="u"><b data-n="9">9</b><span>projects shipped</span></div>
-        <div class="u"><b data-n="333">333</b><span>coding problems solved</span></div>
+        <div class="u"><b data-n="348">348</b><span>coding problems solved</span></div>
         <div class="u"><b data-n="4">4</b><span>certifications</span></div>
       </div>
     </div>
@@ -302,17 +302,17 @@ nav .in{display:flex;align-items:center;gap:16px;padding:12px max(5vw,16px)}
 <section class="band step" id="coding" data-name="Coding" data-cmd="Fetch codolio stats">
   <div class="scan"></div>
   <div class="wrap">
-    <div class="head"><h2>333 problems solved across LeetCode and Codeforces</h2><span class="st">coding</span></div>
+    <div class="head"><h2>348 problems solved across LeetCode and Codeforces</h2><span class="st">coding</span></div>
     <div class="evals">
       <div>
         <div id="rows"></div>
-        <p class="note">Each bar is compared with the larger figure in its pair.</p>
+        <p class="note">Platform bars are out of all 348 solved; difficulty bars are out of 264 on LeetCode. Updated December 2026.</p>
       </div>
       <div class="pf">
-        <a class="u" href="https://leetcode.com/u/aasheeeshh" target="_blank" rel="noopener"><small>LeetCode · aasheeeshh</small><b>249</b><span>problems solved</span></a>
-        <a class="u" href="https://codeforces.com/profile/aasheeshhh" target="_blank" rel="noopener"><small>Codeforces · aasheeshhh</small><b>1182</b><span>rating · 11 contests</span></a>
-        <a class="u" href="https://codolio.com/profile/aasheeesh" target="_blank" rel="noopener"><small>Codolio</small><b>152</b><span>active days</span></a>
-        <a class="u" href="https://codolio.com/profile/aasheeesh" target="_blank" rel="noopener"><small>Codolio</small><b>59</b><span>day max streak</span></a>
+        <a class="u" href="https://leetcode.com/u/aasheeeshh" target="_blank" rel="noopener"><small>LeetCode · aasheeeshh</small><b>264</b><span>problems solved</span></a>
+        <a class="u" href="https://codeforces.com/profile/aasheeshhh" target="_blank" rel="noopener"><small>Codeforces · aasheeshhh</small><b>1187</b><span>rating · max 1189 · 11 contests</span></a>
+        <a class="u" href="https://leetcode.com/u/aasheeeshh" target="_blank" rel="noopener"><small>LeetCode</small><b>168</b><span>medium problems solved</span></a>
+        <a class="u" href="https://codolio.com/profile/aasheeesh" target="_blank" rel="noopener"><small>Codolio · LeetCode</small><b>51</b><span>day max streak</span></a>
       </div>
     </div>
   </div>
@@ -334,7 +334,7 @@ nav .in{display:flex;align-items:center;gap:16px;padding:12px max(5vw,16px)}
     <div class="contact">
       <div class="u">
         <h2>Have a problem worth building for? <em>Let's talk.</em></h2>
-        <p class="lede">I'm happy to talk about internships, research and projects in ML, retrieval and health tech.</p>
+        <p class="lede">I'm looking for SDE and AI/ML internships for May 2027, and happy to talk about research and projects in ML, retrieval and health tech.</p>
       </div>
       <div class="prompt u">
         <div class="q">contact aashish</div>
@@ -381,9 +381,9 @@ const P=[
   {n:'NBA Playing Time Model',k:'Machine learning · Python',m:'94.20%',ml:'R² predicting minutes per game, 1.65 MAE',
    d:'A stacked ensemble of HistGradientBoosting and Random Forest with a RidgeCV meta-learner, custom feature engineering and Hyperopt tuning.',
    t:['Scikit-Learn','Hyperopt','Ensembles'],go:[['View on GitHub',gh('NBA-model')]]},
-  {n:'DermAssist',k:'Explainable AI · Python',m:'Interpretable',ml:'skin lesion classification',
-   d:'Pretrained CNN embeddings feed classical statistical classifiers, with explainable AI techniques showing why each prediction was made.',
-   t:['CNN','Classical ML','XAI'],go:[['View on GitHub',gh('DermAssist')]]},
+  {n:'DermAssist',k:'Explainable AI · Python',m:'88.6%',ml:'test accuracy detecting melanoma, 0.95 AUC-ROC',
+   d:'Frozen ResNet50 embeddings feed classical classifiers (an RBF SVM scored best) on ISIC dermoscopy images, with Captum occlusion heatmaps showing why each prediction was made and a Streamlit app for live predictions.',
+   t:['ResNet50','SVM','Captum','Streamlit'],go:[['View on GitHub',gh('DermAssist')]]},
   {n:'Campus Financial Operations',k:'Full stack · React / Node.js',m:'SQL triggers',ml:'enforce budget policy in the database itself',
    d:'A role-based financial ERP for a university, where spending rules live in the database so no client can bypass them.',
    t:['React','Node.js','SQL'],go:[['View on GitHub',gh('campus-financial-operations-system')]]},
@@ -416,7 +416,7 @@ const T=[
 $('toolset').innerHTML=T.map(([h,s,l])=>`<div class="u"><h3>${esc(h)}</h3><small>${l.length} tools · ${esc(s)}</small><ul>${l.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('');
 
 /* coding rows */
-const R=[['Total solved',333,333],['LeetCode solved',249,333],['CF max rating',1189,1189],['CF rating',1182,1189],['Active days',152,152],['Max streak',59,152]];
+const R=[['Total solved',348,348],['LeetCode',264,348],['Codeforces',84,348],['LeetCode easy',71,264],['LeetCode medium',168,264],['LeetCode hard',25,264]];
 $('rows').innerHTML=R.map(([l,v,max])=>`<div class="row u"><span>${esc(l)}</span><div class="tr"><i style="width:${(v/max*100).toFixed(1)}%"></i></div><b data-n="${v}">${v}</b></div>`).join('');
 
 /* certificates */
