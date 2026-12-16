@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Aashish Arya portfolio</title>
 <meta name="claude:search" content="A dark developer portfolio that an AI agent appears to build as you scroll. Each section starts as a blue wireframe, a red scan line passes over it and the real content assembles, while a small agent console logs every step and a progress bar fills. Black, white, red and blue; also called a personal website, résumé site or dev portfolio.">
-<meta name="description" content="Aashish Arya: B.Tech CS + Biosciences at IIIT Delhi. Projects in ML, retrieval, health tech and systems.">
+<meta name="description" content="Aashish Arya: B.Tech CS + Biosciences at IIIT Delhi. Projects in search, ranking, ML and full-stack systems.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -263,13 +263,13 @@ nav .in{display:flex;align-items:center;gap:16px;padding:12px max(5vw,16px)}
   <div class="glow b"></div><div class="glow"></div>
   <div class="wrap hero">
     <div>
-      <h1>Aashish Arya <span>builds intelligent systems where CS meets biology.</span></h1>
+      <h1>Aashish Arya <span>builds search, ranking and ML systems that hold up at scale.</span></h1>
       <p class="lede">B.Tech in Computer Science and Biosciences at IIIT Delhi. I ship retrieval systems, ML pipelines and voice tools, and I back them with numbers.</p>
       <div class="cta">
         <a class="btn red" href="#projects">See the builds</a>
         <a class="btn" href="offcampusresume.pdf" target="_blank" rel="noopener">Download resume</a>
       </div>
-      <div class="who"><span><b>IIIT Delhi</b> · 2024 batch</span><span><b>Researcher</b> · Linkflow Lab</span><span><b>Codeforces</b> max 1189</span><span><b>9</b> projects shipped</span><span>Open to <b>SDE and AI/ML internships</b> · May 2027</span></div>
+      <div class="who"><span><b>IIIT Delhi</b> · 2024 batch</span><span><b>Researcher</b> · Linkflow Lab</span><span><b>Codeforces</b> max 1189</span><span><b>8</b> projects shipped</span><span>Open to <b>SDE and AI/ML internships</b> · May 2027</span></div>
     </div>
     <div>
       <div class="con" aria-label="An agent's build log of this portfolio">
@@ -284,7 +284,7 @@ nav .in{display:flex;align-items:center;gap:16px;padding:12px max(5vw,16px)}
 <section class="band step b2" id="about" data-name="About" data-cmd="Write about.md">
   <div class="scan"></div>
   <div class="wrap">
-    <div class="head"><h2>Engineering first, biology close behind</h2><span class="st">about</span></div>
+    <div class="head"><h2>Engineering first, with numbers to back it</h2><span class="st">about</span></div>
     <div class="about">
       <div class="txt u">
         <p>I'm a B.Tech student at IIIT Delhi in Computer Science and Biosciences. I like building software that holds up, and using machine learning on messy real data, from skin lesion images to Kannada speech to the web's link graph.</p>
@@ -292,7 +292,7 @@ nav .in{display:flex;align-items:center;gap:16px;padding:12px max(5vw,16px)}
       </div>
       <div class="figs">
         <div class="u"><b data-n="7">7</b><span>CGPA at IIIT Delhi</span></div>
-        <div class="u"><b data-n="9">9</b><span>projects shipped</span></div>
+        <div class="u"><b data-n="8">8</b><span>projects shipped</span></div>
         <div class="u"><b data-n="348">348</b><span>coding problems solved</span></div>
         <div class="u"><b data-n="4">4</b><span>certifications</span></div>
       </div>
@@ -346,7 +346,7 @@ nav .in{display:flex;align-items:center;gap:16px;padding:12px max(5vw,16px)}
 <section class="band step grid-bg" id="projects" data-name="Projects" data-cmd="Bash gh repo list">
   <div class="scan"></div>
   <div class="wrap">
-    <div class="head"><h2>Nine builds, each with something to check</h2><span class="st">projects</span></div>
+    <div class="head"><h2>Eight builds, each with something to check</h2><span class="st">projects</span></div>
     <div class="grid" id="grid"></div>
   </div>
 </section>
@@ -452,13 +452,10 @@ const P=[
    t:['Java','MariaDB','RBAC'],go:[['View on GitHub',gh('FullStack_ERP')]]},
   {n:'RISC-V Assembler',k:'Computer architecture · Python',m:'25+',ml:'instructions in a custom ISA',
    d:'A two-pass assembler with full syntax error detection, plus a functional simulator with a program counter, registers and virtual memory.',
-   t:['Assembler','Simulator'],go:[['View on GitHub',gh('CO_Project_Assembler_Simulator')]]},
-  {n:'Protein Docking Pipeline',k:'Bioinformatics',m:'10 ns',ml:'molecular dynamics simulations',
-   d:'A structural bioinformatics pipeline studying the DQ2.5 / glia-gamma5 complex through molecular docking and MD simulation.',
-   t:['Docking','Molecular dynamics'],go:[['View on GitHub',gh('protein_docking')]]}
+   t:['Assembler','Simulator'],go:[['View on GitHub',gh('CO_Project_Assembler_Simulator')]]}
 ];
 $('grid').innerHTML=P.map((p,i)=>{
-  const top=`<div class="top"><b>build ${i+1}/9</b><span>${esc(p.k)}</span></div>`;
+  const top=`<div class="top"><b>build ${i+1}/${P.length}</b><span>${esc(p.k)}</span></div>`;
   const m=`<div class="m">${esc(p.m)}<small>${esc(p.ml)}</small></div>`;
   const tags=`<div class="tags">${p.t.map(t=>`<span>${esc(t)}</span>`).join('')}</div>`;
   const go=`<div class="go">${p.go.map(([l,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(l)} →</a>`).join('')}</div>`;
@@ -488,7 +485,7 @@ const C=[
   ['Software Engineering Job Simulation','Accenture via Forage · July 2025','Architecture, security, programming, testing and Agile delivery.','accenture.png']
 ];
 $('checks').innerHTML=C.map(([n,w,d,f])=>`<li class="u">${tick}<div><b>${esc(n)}</b><small>${esc(w)}</small><p>${esc(d)}</p></div><a href="${esc(encodeURI(f))}" target="_blank" rel="noopener">View</a></li>`).join('');
-$('interests').insertAdjacentHTML('beforeend',['Competitive programming','Machine learning','Open source','Data science','Bioinformatics'].map(x=>`<span>${esc(x)}</span>`).join(''));
+$('interests').insertAdjacentHTML('beforeend',['Competitive programming','Machine learning','Open source','Data science','Search and ranking'].map(x=>`<span>${esc(x)}</span>`).join(''));
 
 /* sections, nav, hero console */
 const S=[...document.querySelectorAll('.step')];
@@ -497,7 +494,7 @@ $('links').innerHTML=S.map(s=>`<a href="#${s.id}" data-for="${s.id}"><i></i>${es
 const log=[
   ['p','build portfolio --for "Aashish Arya"'],
   ['','<span class="k">Read</span> offcampusresume.pdf','done'],
-  ['','<span class="k">Bash</span> gh repo list aasheeeeesh','9 builds'],
+  ['','<span class="k">Bash</span> gh repo list aasheeeeesh','8 builds'],
   ['','<span class="k">Eval</span> Hybrid-Search-RAG','Recall@5 76.2%'],
   ['','<span class="k">Eval</span> NBA-model','R² 94.20%'],
   ['','<span class="k">Fetch</span> codeforces/aasheeshhh','max 1189'],
