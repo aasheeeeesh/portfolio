@@ -136,6 +136,10 @@ nav .in{display:flex;align-items:center;gap:16px;padding:12px max(5vw,16px)}
 .card .m{font:700 clamp(30px,3vw,40px)/1 var(--head);color:var(--red)}
 .card .m small{display:block;font:400 14px/1.45 Inter,sans-serif;color:var(--mute);margin-top:6px}
 .card p{color:var(--mute);font-size:15.5px}
+.shot{margin:0;display:flex;flex-direction:column;gap:6px}
+.shot img{display:block;width:100%;height:auto;border-radius:10px;border:1px solid var(--line)}
+.shot a:hover img{border-color:var(--blue)}
+.shot figcaption{font:12px var(--mono);color:var(--dim)}
 .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
 .tags span{font:13px var(--mono);padding:3px 10px;border-radius:6px;background:rgba(61,123,255,.12);color:var(--blue2)}
 .go{display:flex;flex-wrap:wrap;gap:4px 18px;font-weight:500;font-size:15px}
@@ -443,7 +447,8 @@ const P=[
    t:['Scikit-Learn','Hyperopt','Ensembles'],go:[['View on GitHub',gh('NBA-model')]]},
   {n:'DermAssist',k:'Explainable AI · Python',m:'88.6%',ml:'test accuracy detecting melanoma, 0.95 AUC-ROC',
    d:'Frozen ResNet50 embeddings feed classical classifiers (an RBF SVM scored best) on ISIC dermoscopy images, with Captum occlusion heatmaps showing why each prediction was made and a Streamlit app for live predictions.',
-   t:['ResNet50','SVM','Captum','Streamlit'],go:[['View on GitHub',gh('DermAssist')]]},
+   t:['ResNet50','SVM','Captum','Streamlit'],go:[['View on GitHub',gh('DermAssist')]],
+   img:['dermassist-demo.png','DermAssist app output: a held-out melanoma image classified malignant at 98.6% confidence, with its occlusion attribution map and overlay','Live run: held-out ISIC image, flagged malignant at 98.6%']},
   {n:'Campus Financial Operations',k:'Full stack · React / Node.js',m:'SQL triggers',ml:'enforce budget policy in the database itself',
    d:'A role-based financial ERP for a university, where spending rules live in the database so no client can bypass them.',
    t:['React','Node.js','SQL'],go:[['View on GitHub',gh('campus-financial-operations-system')]]},
@@ -458,9 +463,10 @@ $('grid').innerHTML=P.map((p,i)=>{
   const top=`<div class="top"><b>build ${i+1}/${P.length}</b><span>${esc(p.k)}</span></div>`;
   const m=`<div class="m">${esc(p.m)}<small>${esc(p.ml)}</small></div>`;
   const tags=`<div class="tags">${p.t.map(t=>`<span>${esc(t)}</span>`).join('')}</div>`;
+  const shot=p.img?`<figure class="shot"><a href="${esc(p.img[0])}" target="_blank" rel="noopener"><img src="${esc(p.img[0])}" alt="${esc(p.img[1])}" loading="lazy" width="1460" height="629"></a><figcaption>${esc(p.img[2])}</figcaption></figure>`:'';
   const go=`<div class="go">${p.go.map(([l,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(l)} →</a>`).join('')}</div>`;
   if(p.big) return `<article class="card big u">${top}<h3>${esc(p.n)}</h3><div class="split"><div style="display:flex;flex-direction:column;gap:14px">${m}<p>${esc(p.d)}</p></div><ol class="steps">${p.s.map(s=>`<li>${esc(s)}</li>`).join('')}</ol></div>${tags}${go}</article>`;
-  return `<article class="card u">${top}<h3>${esc(p.n)}</h3>${m}<p>${esc(p.d)}</p>${tags}${go}</article>`;
+  return `<article class="card u">${top}<h3>${esc(p.n)}</h3>${shot}${m}<p>${esc(p.d)}</p>${tags}${go}</article>`;
 }).join('');
 
 /* tools */
