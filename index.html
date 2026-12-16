@@ -223,6 +223,28 @@ nav .in{display:flex;align-items:center;gap:16px;padding:12px max(5vw,16px)}
 .hud .pb{height:2px;background:var(--line)}.hud .pb i{display:block;height:100%;width:0;background:var(--red);transition:width .5s}
 @media(max-width:700px){.hud{left:10px;right:10px;bottom:10px;width:auto}.hud ol{height:calc(1.6em + 18px)}body{padding-bottom:96px}}
 
+
+/* experience */
+.exp{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:16px}
+.exp>div{background:var(--sf);border:1px solid var(--line);border-radius:16px;padding:24px}
+.role small{display:block;color:var(--blue2);font:13px var(--mono)}
+.role h3{font-size:clamp(24px,2.6vw,30px);margin:10px 0 6px}
+.role .org{font-size:18px}.role .org b{color:var(--red)}
+.role .adv{color:var(--mute);margin-top:4px}
+.role .stack{display:flex;flex-wrap:wrap;gap:6px;margin-top:18px}
+.role .stack span{font:13px var(--mono);padding:3px 10px;border-radius:6px;background:rgba(61,123,255,.12);color:var(--blue2)}
+.role .go{margin-top:18px}
+.work ul{margin:0;padding-left:1.1em;color:var(--mute)}.work li+li{margin-top:10px}.work li b{color:var(--ink);font-weight:600}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:22px 0}
+.kpis div{border-top:2px solid var(--blue);padding-top:10px}
+.kpis b{display:block;font:700 clamp(26px,3vw,34px)/1.1 var(--head)}
+.kpis span{color:var(--mute);font-size:14px}
+.speed .row{grid-template-columns:10em minmax(0,1fr) 8.5em;padding:8px 0}
+.speed .row b{font-size:16px;color:var(--red)}
+@media(max-width:940px){.exp{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){.kpis{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:480px){.speed .row{grid-template-columns:minmax(0,1fr) 8em}.speed .tr{grid-column:1/-1;order:3}}
+
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.ln{opacity:1}}
 </style>
 </head>
@@ -247,7 +269,7 @@ nav .in{display:flex;align-items:center;gap:16px;padding:12px max(5vw,16px)}
         <a class="btn red" href="#projects">See the builds</a>
         <a class="btn" href="offcampusresume.pdf" target="_blank" rel="noopener">Download resume</a>
       </div>
-      <div class="who"><span><b>IIIT Delhi</b> · 2024 batch</span><span><b>Codeforces</b> max 1189</span><span><b>9</b> projects shipped</span><span>Open to <b>SDE and AI/ML internships</b> · May 2027</span></div>
+      <div class="who"><span><b>IIIT Delhi</b> · 2024 batch</span><span><b>Researcher</b> · Linkflow Lab</span><span><b>Codeforces</b> max 1189</span><span><b>9</b> projects shipped</span><span>Open to <b>SDE and AI/ML internships</b> · May 2027</span></div>
     </div>
     <div>
       <div class="con" aria-label="An agent's build log of this portfolio">
@@ -279,6 +301,44 @@ nav .in{display:flex;align-items:center;gap:16px;padding:12px max(5vw,16px)}
       <div class="u"><small>2024 to now</small><b>IIIT Delhi</b><span>B.Tech CS + Biosciences · CGPA 7</span></div>
       <div class="u"><small>Class XII</small><b>DPS RK Puram</b><span>90.8%</span></div>
       <div class="u"><small>Class X</small><b>DAV Public School</b><span>94.4%</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band step" id="experience" data-name="Experience" data-cmd="Read BTP report">
+  <div class="scan"></div>
+  <div class="wrap">
+    <div class="head"><h2>Research: ranking the web from its links, on one laptop</h2><span class="st">experience</span></div>
+    <div class="exp">
+      <div class="role u">
+        <small>Aug 2026 to now</small>
+        <h3>Undergraduate Student Researcher</h3>
+        <p class="org"><b>B.Tech Project</b> · IIIT Delhi</p>
+        <p class="adv">Advisor: Dr. Gaurav Ahuja</p>
+        <p class="adv">Generating Domain Specific Agents · main system: Linkflow Lab</p>
+        <div class="stack"><span>Python</span><span>DuckDB</span><span>SciPy</span><span>FastAPI</span><span>React</span><span>TypeScript</span><span>pytest</span><span>Vitest</span></div>
+        <div class="go"><a href="https://github.com/aasheeeeesh/LinkFlow" target="_blank" rel="noopener">View on GitHub →</a></div>
+      </div>
+      <div class="work u">
+        <ul>
+          <li>Built <b>Linkflow Lab</b>, a link-analysis site over the Common Crawl web graph, on a 16 GB laptop. Every number names its algorithm, parameters and data release.</li>
+          <li>Implemented <b>19 ranking variants</b> on the top 1M domains: PageRank (4 damping values, 4 dangling-node strategies), TrustRank, spam mass, topic-sensitive and weighted PageRank, plus live PageRank, HITS and what-if runs with a 5 s budget and rate limiting.</li>
+          <li>Checked the algorithms against NetworkX and the source papers with <b>391 automated tests</b>, all passing.</li>
+          <li>Surfaced what a rank table hides: googletagmanager.com ranks 4th by PageRank, ahead of Wikipedia, and TrustRank lifts harvard.edu from 159th to 32nd.</li>
+        </ul>
+        <div class="kpis">
+          <div><b data-n="118">118</b><span>million domains searchable</span></div>
+          <div><b>99.7M</b><span>links in my top-1M graph</span></div>
+          <div><b data-n="19">19</b><span>algorithm variants</span></div>
+          <div><b data-n="391">391</b><span>tests passing</span></div>
+        </div>
+        <div class="speed">
+          <div class="row"><span>Live PageRank</span><div class="tr"><i style="width:18%"></i></div><b>3.6 s → 0.65 s</b></div>
+          <div class="row"><span>SQL join per file</span><div class="tr"><i style="width:1%"></i></div><b>10+ min → 1 s</b></div>
+          <div class="row"><span>Rank-history storage</span><div class="tr"><i style="width:22%"></i></div><b>20 → 4.45 GB</b></div>
+        </div>
+        <p class="note" style="margin-top:10px">Bars show the new cost as a share of the old one. Source: BTP report, November 2026.</p>
+      </div>
     </div>
   </div>
 </section>
@@ -353,7 +413,7 @@ nav .in{display:flex;align-items:center;gap:16px;padding:12px max(5vw,16px)}
 </section>
 
 <aside class="hud" id="hud" aria-live="polite">
-  <div class="hb"><i></i>agent · build<span class="pc" id="pc">0 / 6</span><button id="all" type="button">Build all</button></div>
+  <div class="hb"><i></i>agent · build<span class="pc" id="pc">0 / 7</span><button id="all" type="button">Build all</button></div>
   <ol id="log"></ol>
   <div class="pb"><i id="pb"></i></div>
 </aside>
@@ -375,7 +435,7 @@ const P=[
   {n:'Hybrid Search RAG',k:'Retrieval · Python',m:'76.2%',ml:'Recall@5 after reranking, up from 57.1% with BM25 alone',
    d:'BM25 and dense BGE search fused with Reciprocal Rank Fusion, reranked by a cross-encoder, and scored by a 42-question gold-set eval harness. MRR 0.599.',
    t:['BM25','ChromaDB','Cross-encoder','FastAPI'],go:[['View on GitHub',gh('Hybrid-Search-RAG')]]},
-  {n:'Linkflow Lab',k:'Graph algorithms · Python',m:'118M',ml:'domains from the Common Crawl web graph',
+  {n:'Linkflow Lab',k:'Research project · Python',m:'118M',ml:'domains from the Common Crawl web graph',
    d:'A link-analysis site that runs PageRank, TrustRank, HITS and 19 algorithm variants on public data, with live experiments and a step-by-step graph builder.',
    t:['PageRank','HITS','Common Crawl'],go:[['View on GitHub',gh('LinkFlow')]]},
   {n:'NBA Playing Time Model',k:'Machine learning · Python',m:'94.20%',ml:'R² predicting minutes per game, 1.65 MAE',
@@ -441,7 +501,7 @@ const log=[
   ['','<span class="k">Eval</span> Hybrid-Search-RAG','Recall@5 76.2%'],
   ['','<span class="k">Eval</span> NBA-model','R² 94.20%'],
   ['','<span class="k">Fetch</span> codeforces/aasheeshhh','max 1189'],
-  ['h','Plan · 6 sections'],
+  ['h',`Plan · ${S.length} sections`],
   ['plan',S.map(s=>`<span data-for="${s.id}">${esc(s.dataset.name)}</span>`).join('')],
   ['w','waiting for you to scroll <span class="cur"></span>']
 ];
@@ -458,7 +518,7 @@ const mark=(id,st)=>{
   const n=S.filter(s=>state[s.id]==='done').length;
   $('pc').textContent=`${n} / ${S.length}`;
   $('pb').style.width=(n/S.length*100)+'%';
-  if(n===S.length){$('hud').classList.add('fin');$('final').textContent='✓ Build complete · 6 / 6 sections · 0 errors';$('all').hidden=true}
+  if(n===S.length){$('hud').classList.add('fin');$('final').textContent=`✓ Build complete · ${S.length} / ${S.length} sections · 0 errors`;$('all').hidden=true}
 };
 const syncPlan=()=>Object.entries(state).forEach(([id,st])=>document.querySelectorAll(`.plan [data-for="${id}"]`).forEach(e=>e.classList.add(st)));
 
@@ -489,7 +549,7 @@ const build=(s,fast)=>{
 };
 
 drawRun();
-say('Plan ready · 6 sections queued','k');
+say(`Plan ready · ${S.length} sections queued`,'k');
 if(still||!('IntersectionObserver' in window)){
   S.forEach(s=>{stOf(s).textContent=`✓ ${s.dataset.name.toLowerCase()} built`;mark(s.id,'done')});
   syncPlan();
