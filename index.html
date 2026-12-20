@@ -176,26 +176,18 @@ nav .in{display:flex;align-items:center;gap:16px;padding:12px max(5vw,16px)}
 .pf{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .pf a{display:block;text-decoration:none;background:var(--sf);border:1px solid var(--line);border-radius:14px;padding:18px}
 .pf a:hover{border-color:var(--red)}
+.pf .rw-btn{grid-column:1/-1;background:linear-gradient(120deg,#1a1220,#111a2e);border-color:#2a3a66}
+.pf .rw-btn b{color:var(--red)}
+.lb{max-width:min(94vw,1100px);max-height:92vh;padding:0;border:1px solid var(--line);border-radius:14px;background:var(--bg2);overflow:hidden}
+.lb::backdrop{background:rgba(3,4,8,.85)}
+.lb img{display:block;max-width:100%;max-height:calc(92vh - 52px);margin:0 auto;object-fit:contain}
+.lb form{display:flex;justify-content:flex-end;padding:8px}
+.lb button{font:13px var(--mono);color:var(--ink);background:var(--sf);border:1px solid var(--line);border-radius:8px;padding:8px 14px;cursor:pointer}
+.lb button:hover{border-color:var(--red)}
 .pf small{color:var(--blue2);font:13px var(--mono)}
 .pf b{display:block;font:700 clamp(34px,4vw,46px)/1.1 var(--head);margin:6px 0 2px}
 .pf span{color:var(--mute);font-size:15px}
 .note{margin-top:16px;color:var(--dim);font-size:14px}
-.rewind{margin-top:clamp(28px,4vw,44px);background:var(--sf);border:1px solid var(--line);border-radius:16px;padding:clamp(18px,3vw,28px)}
-.rw-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;font:14px var(--mono)}
-.rw-head .q{color:var(--ink)}.rw-head .q::before{content:"$ ";color:var(--red)}
-.rw-head a{color:var(--blue2);text-decoration:none}.rw-head a:hover{color:var(--red)}
-.rw-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:clamp(20px,4vw,48px);align-items:end;margin-top:22px}
-.rw-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 14px}
-.rw-lead{grid-column:1/-1}
-.rw-stats b{display:block;font:700 clamp(30px,3.4vw,42px)/1 var(--head);color:var(--ink)}
-.rw-lead b{color:var(--red);font-size:clamp(40px,4.6vw,58px)!important}
-.rw-stats span{color:var(--mute);font-size:14px}
-.rw-chart{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:6px;height:190px;align-items:end}
-.mo{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;gap:6px}
-.mo i{font:11px var(--mono);font-style:normal;color:var(--mute);min-height:14px}
-.mo span{width:100%;max-width:30px;border-radius:5px 5px 2px 2px;background:linear-gradient(180deg,var(--red),var(--blue))}
-.mo b{font:12px var(--mono);color:var(--dim);font-weight:400}
-@media(max-width:700px){.rw-body{grid-template-columns:minmax(0,1fr)}.rw-chart{height:150px;gap:4px}.mo i{font-size:10px}}
 @media(max-width:940px){.evals{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:420px){.row{grid-template-columns:7.2em minmax(0,1fr) 3.6em}}
 
@@ -393,20 +385,8 @@ nav .in{display:flex;align-items:center;gap:16px;padding:12px max(5vw,16px)}
         <a class="u" href="https://codeforces.com/profile/aasheeshhh" target="_blank" rel="noopener"><small>Codeforces · aasheeshhh</small><b>1187</b><span>rating · max 1189 · 11 contests</span></a>
         <a class="u" href="https://leetcode.com/u/aasheeeshh" target="_blank" rel="noopener"><small>LeetCode</small><b>168</b><span>medium problems solved</span></a>
         <a class="u" href="https://codolio.com/profile/aasheeesh" target="_blank" rel="noopener"><small>Codolio · LeetCode</small><b>51</b><span>day max streak</span></a>
+        <a class="u rw-btn" href="leetcode-rewind-2026.jpg" target="_blank" rel="noopener" data-lb="My LeetCode Rewind 2026: 308 accepted, 418 submissions; 43 easy, 124 medium and 21 hard problems solved; 2 badges; mostly C++"><small>Tap to open</small><b>2026 LeetCode Rewind</b><span>188 problems solved this year →</span></a>
       </div>
-    </div>
-    <div class="rewind u">
-      <div class="rw-head"><span class="q">leetcode rewind --year 2026</span><a href="https://leetcode.com/u/aasheeeshh" target="_blank" rel="noopener">LeetCode profile →</a></div>
-      <div class="rw-body">
-        <div class="rw-stats">
-          <div class="rw-lead"><b data-n="188">188</b><span>problems solved in 2026 · 43 easy, 124 medium, 21 hard</span></div>
-          <div><b data-n="101">101</b><span>active days</span></div>
-          <div><b data-n="418">418</b><span>submissions</span></div>
-          <div><b data-n="51">51</b><span>day best streak</span></div>
-        </div>
-        <div class="rw-chart" role="img" aria-label="LeetCode submissions per month in 2026: Jan 88, Feb 0, Mar 0, Apr 16, May 65, Jun 136, Jul 109, Aug 2, Sep 0, Oct 0, Nov 0, Dec 2"><div class="mo" title="Jan: 88 submissions"><i>88</i><span style="height:65%"></span><b>J</b></div><div class="mo" title="Feb: 0 submissions"><i></i><span style="height:0%"></span><b>F</b></div><div class="mo" title="Mar: 0 submissions"><i></i><span style="height:0%"></span><b>M</b></div><div class="mo" title="Apr: 16 submissions"><i>16</i><span style="height:12%"></span><b>A</b></div><div class="mo" title="May: 65 submissions"><i>65</i><span style="height:48%"></span><b>M</b></div><div class="mo" title="Jun: 136 submissions"><i>136</i><span style="height:100%"></span><b>J</b></div><div class="mo" title="Jul: 109 submissions"><i>109</i><span style="height:80%"></span><b>J</b></div><div class="mo" title="Aug: 2 submissions"><i>2</i><span style="height:2%"></span><b>A</b></div><div class="mo" title="Sep: 0 submissions"><i></i><span style="height:0%"></span><b>S</b></div><div class="mo" title="Oct: 0 submissions"><i></i><span style="height:0%"></span><b>O</b></div><div class="mo" title="Nov: 0 submissions"><i></i><span style="height:0%"></span><b>N</b></div><div class="mo" title="Dec: 2 submissions"><i>2</i><span style="height:2%"></span><b>D</b></div></div>
-      </div>
-      <p class="note">Solved counts from my LeetCode Rewind 2026, mostly in C++. Bars show submissions per month from LeetCode's public calendar; June was the busiest, with 136.</p>
     </div>
   </div>
 </section>
@@ -492,7 +472,7 @@ $('grid').innerHTML=P.map((p,i)=>{
   const top=`<div class="top"><b>build ${i+1}/${P.length}</b><span>${esc(p.k)}</span></div>`;
   const m=`<div class="m">${esc(p.m)}<small>${esc(p.ml)}</small></div>`;
   const tags=`<div class="tags">${p.t.map(t=>`<span>${esc(t)}</span>`).join('')}</div>`;
-  const shot=p.img?`<figure class="shot"><a href="${esc(p.img[0])}" target="_blank" rel="noopener"><img src="${esc(p.img[0])}" alt="${esc(p.img[1])}" loading="lazy" width="1460" height="629"></a><figcaption>${esc(p.img[2])}</figcaption></figure>`:'';
+  const shot=p.img?`<figure class="shot"><a href="${esc(p.img[0])}" target="_blank" rel="noopener" data-lb="${esc(p.img[1])}"><img src="${esc(p.img[0])}" alt="${esc(p.img[1])}" width="1460" height="629"></a><figcaption>${esc(p.img[2])}</figcaption></figure>`:'';
   const go=`<div class="go">${p.go.map(([l,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(l)} →</a>`).join('')}</div>`;
   if(p.big) return `<article class="card big u">${top}<h3>${esc(p.n)}</h3><div class="split"><div style="display:flex;flex-direction:column;gap:14px">${m}<p>${esc(p.d)}</p></div><ol class="steps">${p.s.map(s=>`<li>${esc(s)}</li>`).join('')}</ol></div>${tags}${go}</article>`;
   return `<article class="card u">${top}<h3>${esc(p.n)}</h3>${shot}${m}<p>${esc(p.d)}</p>${tags}${go}</article>`;
@@ -607,6 +587,12 @@ const onScroll=()=>{const h=document.documentElement.scrollHeight-innerHeight;pr
 addEventListener('scroll',onScroll,{passive:true});onScroll();
 
 /* copy email */
+/* lightbox: tap an image link to view it in place */
+const lb=document.createElement('dialog');lb.className='lb';
+lb.innerHTML='<form method="dialog"><button type="submit">Close ✕</button></form><img alt="">';
+document.body.appendChild(lb);
+lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
+document.addEventListener('click',e=>{const a=e.target.closest('a[data-lb]');if(!a||!lb.showModal)return;e.preventDefault();const im=lb.querySelector('img');im.src=a.getAttribute('href');im.alt=a.dataset.lb;lb.showModal()});
 const cp=$('copy');
 cp.addEventListener('click',async()=>{
   try{await navigator.clipboard.writeText($('mail').textContent);cp.textContent='Copied'}
