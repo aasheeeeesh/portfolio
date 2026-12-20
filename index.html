@@ -180,6 +180,21 @@ nav .in{display:flex;align-items:center;gap:16px;padding:12px max(5vw,16px)}
 .pf b{display:block;font:700 clamp(34px,4vw,46px)/1.1 var(--head);margin:6px 0 2px}
 .pf span{color:var(--mute);font-size:15px}
 .note{margin-top:16px;color:var(--dim);font-size:14px}
+.rewind{margin-top:clamp(28px,4vw,44px);background:var(--sf);border:1px solid var(--line);border-radius:16px;padding:clamp(18px,3vw,28px)}
+.rw-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;font:14px var(--mono)}
+.rw-head .q{color:var(--ink)}.rw-head .q::before{content:"$ ";color:var(--red)}
+.rw-head a{color:var(--blue2);text-decoration:none}.rw-head a:hover{color:var(--red)}
+.rw-body{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr);gap:clamp(20px,4vw,48px);align-items:end;margin-top:22px}
+.rw-stats{display:grid;gap:14px}
+.rw-stats b{display:block;font:700 clamp(30px,3.4vw,42px)/1 var(--head);color:var(--ink)}
+.rw-stats div:first-child b{color:var(--red)}
+.rw-stats span{color:var(--mute);font-size:14px}
+.rw-chart{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:6px;height:190px;align-items:end}
+.mo{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;gap:6px}
+.mo i{font:11px var(--mono);font-style:normal;color:var(--mute);min-height:14px}
+.mo span{width:100%;max-width:30px;border-radius:5px 5px 2px 2px;background:linear-gradient(180deg,var(--red),var(--blue))}
+.mo b{font:12px var(--mono);color:var(--dim);font-weight:400}
+@media(max-width:700px){.rw-body{grid-template-columns:minmax(0,1fr)}.rw-stats{grid-template-columns:repeat(3,minmax(0,1fr))}.rw-chart{height:150px;gap:4px}.mo i{font-size:10px}}
 @media(max-width:940px){.evals{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:420px){.row{grid-template-columns:7.2em minmax(0,1fr) 3.6em}}
 
@@ -297,7 +312,7 @@ nav .in{display:flex;align-items:center;gap:16px;padding:12px max(5vw,16px)}
       <div class="figs">
         <div class="u"><b data-n="7">7</b><span>CGPA at IIIT Delhi</span></div>
         <div class="u"><b data-n="8">8</b><span>projects shipped</span></div>
-        <div class="u"><b data-n="348">348</b><span>coding problems solved</span></div>
+        <div class="u"><b data-n="350">350</b><span>coding problems solved</span></div>
         <div class="u"><b data-n="4">4</b><span>certifications</span></div>
       </div>
     </div>
@@ -366,18 +381,30 @@ nav .in{display:flex;align-items:center;gap:16px;padding:12px max(5vw,16px)}
 <section class="band step" id="coding" data-name="Coding" data-cmd="Fetch codolio stats">
   <div class="scan"></div>
   <div class="wrap">
-    <div class="head"><h2>348 problems solved across LeetCode and Codeforces</h2><span class="st">coding</span></div>
+    <div class="head"><h2>350 problems solved across LeetCode and Codeforces</h2><span class="st">coding</span></div>
     <div class="evals">
       <div>
         <div id="rows"></div>
-        <p class="note">Platform bars are out of all 348 solved; difficulty bars are out of 264 on LeetCode. Updated December 2026.</p>
+        <p class="note">Platform bars are out of all 350 solved; difficulty bars are out of 266 on LeetCode. Updated December 2026.</p>
       </div>
       <div class="pf">
-        <a class="u" href="https://leetcode.com/u/aasheeeshh" target="_blank" rel="noopener"><small>LeetCode · aasheeeshh</small><b>264</b><span>problems solved</span></a>
+        <a class="u" href="https://leetcode.com/u/aasheeeshh" target="_blank" rel="noopener"><small>LeetCode · aasheeeshh</small><b>266</b><span>problems solved</span></a>
         <a class="u" href="https://codeforces.com/profile/aasheeshhh" target="_blank" rel="noopener"><small>Codeforces · aasheeshhh</small><b>1187</b><span>rating · max 1189 · 11 contests</span></a>
         <a class="u" href="https://leetcode.com/u/aasheeeshh" target="_blank" rel="noopener"><small>LeetCode</small><b>168</b><span>medium problems solved</span></a>
         <a class="u" href="https://codolio.com/profile/aasheeesh" target="_blank" rel="noopener"><small>Codolio · LeetCode</small><b>51</b><span>day max streak</span></a>
       </div>
+    </div>
+    <div class="rewind u">
+      <div class="rw-head"><span class="q">leetcode rewind --year 2026</span><a href="https://leetcode.com/u/aasheeeshh" target="_blank" rel="noopener">LeetCode profile →</a></div>
+      <div class="rw-body">
+        <div class="rw-stats">
+          <div><b data-n="101">101</b><span>active days</span></div>
+          <div><b data-n="418">418</b><span>submissions</span></div>
+          <div><b data-n="51">51</b><span>day best streak</span></div>
+        </div>
+        <div class="rw-chart" role="img" aria-label="LeetCode submissions per month in 2026: Jan 88, Feb 0, Mar 0, Apr 16, May 65, Jun 136, Jul 109, Aug 2, Sep 0, Oct 0, Nov 0, Dec 2"><div class="mo" title="Jan: 88 submissions"><i>88</i><span style="height:65%"></span><b>J</b></div><div class="mo" title="Feb: 0 submissions"><i></i><span style="height:0%"></span><b>F</b></div><div class="mo" title="Mar: 0 submissions"><i></i><span style="height:0%"></span><b>M</b></div><div class="mo" title="Apr: 16 submissions"><i>16</i><span style="height:12%"></span><b>A</b></div><div class="mo" title="May: 65 submissions"><i>65</i><span style="height:48%"></span><b>M</b></div><div class="mo" title="Jun: 136 submissions"><i>136</i><span style="height:100%"></span><b>J</b></div><div class="mo" title="Jul: 109 submissions"><i>109</i><span style="height:80%"></span><b>J</b></div><div class="mo" title="Aug: 2 submissions"><i>2</i><span style="height:2%"></span><b>A</b></div><div class="mo" title="Sep: 0 submissions"><i></i><span style="height:0%"></span><b>S</b></div><div class="mo" title="Oct: 0 submissions"><i></i><span style="height:0%"></span><b>O</b></div><div class="mo" title="Nov: 0 submissions"><i></i><span style="height:0%"></span><b>N</b></div><div class="mo" title="Dec: 2 submissions"><i>2</i><span style="height:2%"></span><b>D</b></div></div>
+      </div>
+      <p class="note">Submissions per month in 2026, from LeetCode's public submission calendar. June was the busiest month, with 136.</p>
     </div>
   </div>
 </section>
@@ -479,7 +506,7 @@ const T=[
 $('toolset').innerHTML=T.map(([h,s,l])=>`<div class="u"><h3>${esc(h)}</h3><small>${l.length} tools · ${esc(s)}</small><ul>${l.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('');
 
 /* coding rows */
-const R=[['Total solved',348,348],['LeetCode',264,348],['Codeforces',84,348],['LeetCode easy',71,264],['LeetCode medium',168,264],['LeetCode hard',25,264]];
+const R=[['Total solved',350,350],['LeetCode',266,350],['Codeforces',84,350],['LeetCode easy',73,266],['LeetCode medium',168,266],['LeetCode hard',25,266]];
 $('rows').innerHTML=R.map(([l,v,max])=>`<div class="row u"><span>${esc(l)}</span><div class="tr"><i style="width:${(v/max*100).toFixed(1)}%"></i></div><b data-n="${v}">${v}</b></div>`).join('');
 
 /* certificates */
