@@ -8,7 +8,7 @@
 <meta name="description" content="Aashish Arya: B.Tech CS + Biosciences at IIIT Delhi. Projects in search, ranking, ML and full-stack systems.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Great+Vibes&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:dark;
 --bg:#07080c;--bg2:#0c0e15;--sf:#11141d;--sf2:#171b27;--line:#222838;
@@ -257,10 +257,59 @@ nav .in{display:flex;align-items:center;gap:16px;padding:12px max(5vw,16px)}
 @media(max-width:700px){.kpis{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
 @media(max-width:480px){.speed .row{grid-template-columns:minmax(0,1fr) 8em}.speed .tr{grid-column:1/-1;order:3}}
 
+/* intro */
+html.in-lock{overflow:hidden}
+#intro{position:fixed;inset:0;z-index:100;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 45%,#10142a 0%,var(--bg) 62%);transition:opacity .6s ease,transform .6s ease;cursor:pointer}
+#intro.out{opacity:0;transform:translateY(-3%);pointer-events:none}
+.in-wrap{width:min(92vw,900px);text-align:center}
+.in-cmd{font:14px var(--mono);color:var(--mute);opacity:0;transition:opacity .5s}
+.in-cmd::before{content:"$ ";color:var(--red)}
+.in-svg{display:block;width:100%;height:auto;overflow:visible}
+.in-svg text{font:150px "Great Vibes",cursive;fill:#f5f6fa;fill-opacity:0;stroke:#f5f6fa;stroke-width:1.4;stroke-linejoin:round}
+.in-svg tspan{stroke-dasharray:1100;stroke-dashoffset:1100}
+.in-line{fill:none;stroke:url(#ing);stroke-width:4;stroke-linecap:round;stroke-dasharray:520;stroke-dashoffset:520}
+.in-sub{font:14px var(--mono);color:var(--dim);opacity:0;transform:translateY(6px);transition:opacity .6s,transform .6s}
+.in-skip{position:absolute;right:20px;bottom:20px;font:13px var(--mono);color:var(--mute);background:transparent;border:1px solid var(--line);border-radius:8px;padding:8px 14px;cursor:pointer}
+.in-skip:hover{color:var(--ink);border-color:var(--red)}
+#intro.play .in-cmd{opacity:1}
+#intro.play tspan{animation:in-draw .75s cubic-bezier(.5,0,.3,1) forwards;animation-delay:calc(.25s + var(--i) * .15s)}
+#intro.play .in-svg text{animation:in-fill .6s ease 2.2s forwards}
+#intro.play .in-line{animation:in-draw .7s ease-out 2.4s forwards}
+#intro.play .in-sub{opacity:1;transform:none;transition-delay:2.7s}
+@keyframes in-draw{to{stroke-dashoffset:0}}
+@keyframes in-fill{to{fill-opacity:1;stroke-width:.4}}
+@media(max-width:600px){.in-cmd,.in-sub{font-size:12px}.in-sub{padding:0 16px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.ln{opacity:1}}
 </style>
 </head>
 <body>
+<div id="intro" aria-hidden="true">
+  <div class="in-wrap">
+    <div class="in-cmd">whoami</div>
+    <svg class="in-svg" viewBox="0 0 900 230" role="img"><text x="450" y="150" text-anchor="middle"><tspan style="--i:0">A</tspan><tspan style="--i:1">a</tspan><tspan style="--i:2">s</tspan><tspan style="--i:3">h</tspan><tspan style="--i:4">i</tspan><tspan style="--i:5">s</tspan><tspan style="--i:6">h</tspan><tspan style="--i:8" dx="34">A</tspan><tspan style="--i:9">r</tspan><tspan style="--i:10">y</tspan><tspan style="--i:11">a</tspan></text><path class="in-line" d="M210 192 C 380 178, 560 206, 700 184"/>
+      <defs><linearGradient id="ing" x1="0" x2="1"><stop offset="0" stop-color="#ff2e43"/><stop offset="1" stop-color="#3d7bff"/></linearGradient></defs></svg>
+    <div class="in-sub">B.Tech CS · IIIT Delhi · building search, ranking and ML systems</div>
+  </div>
+  <button class="in-skip" type="button">Skip intro</button>
+</div>
+<script>
+/* cursive name intro: once per visit; skipped for reduced motion */
+(function(){
+  var el=document.getElementById('intro'),done=false;
+  var seen=false;try{seen=sessionStorage.getItem('introSeen')==='1'}catch(e){}
+  window.introDone=new Promise(function(res){window.__introRes=res});
+  function finish(){if(done)return;done=true;try{sessionStorage.setItem('introSeen','1')}catch(e){}
+    el.classList.add('out');document.documentElement.classList.remove('in-lock');
+    setTimeout(function(){el.remove();window.__introRes()},650);}
+  if(seen||matchMedia('(prefers-reduced-motion: reduce)').matches){el.remove();window.__introRes();return}
+  document.documentElement.classList.add('in-lock');
+  el.addEventListener('click',finish);
+  addEventListener('keydown',function k(e){removeEventListener('keydown',k);finish()});
+  var go=function(){el.classList.add('play');setTimeout(finish,3900)};
+  var f=document.fonts&&document.fonts.load?document.fonts.load('150px "Great Vibes"'):Promise.resolve();
+  Promise.race([f,new Promise(function(r){setTimeout(r,1500)})]).then(go,go);
+})();
+</script>
 
 <nav>
   <div class="in">
@@ -577,7 +626,7 @@ if(still||!('IntersectionObserver' in window)){
     S.slice(0,i).forEach(p=>build(p,true));
     build(e.target,false);io.unobserve(e.target);
   }),{rootMargin:'0px 0px -25% 0px',threshold:.08});
-  S.forEach(s=>io.observe(s));
+  (window.introDone||Promise.resolve()).then(()=>S.forEach(s=>io.observe(s)));
 }
 $('all').addEventListener('click',()=>S.forEach(s=>build(s,true)));
 
