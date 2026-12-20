@@ -8,7 +8,7 @@
 <meta name="description" content="Aashish Arya: B.Tech CS + Biosciences at IIIT Delhi. Projects in search, ranking, ML and full-stack systems.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Great+Vibes&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Pinyon+Script&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:dark;
 --bg:#07080c;--bg2:#0c0e15;--sf:#11141d;--sf2:#171b27;--line:#222838;
@@ -259,25 +259,28 @@ nav .in{display:flex;align-items:center;gap:16px;padding:12px max(5vw,16px)}
 
 /* intro */
 html.in-lock{overflow:hidden}
-#intro{position:fixed;inset:0;z-index:100;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 45%,#10142a 0%,var(--bg) 62%);transition:opacity .6s ease,transform .6s ease;cursor:pointer}
+#intro{position:fixed;inset:0;z-index:100;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 45%,#10142a 0%,var(--bg) 62%);transition:opacity .7s ease,transform .7s ease;cursor:pointer;overflow:hidden}
 #intro.out{opacity:0;transform:translateY(-3%);pointer-events:none}
 .in-wrap{width:min(92vw,900px);text-align:center}
-.in-cmd{font:14px var(--mono);color:var(--mute);opacity:0;transition:opacity .5s}
+.in-cmd{font:14px var(--mono);color:var(--mute);opacity:0;transition:opacity .6s}
 .in-cmd::before{content:"$ ";color:var(--red)}
 .in-svg{display:block;width:100%;height:auto;overflow:visible}
-.in-svg text{font:150px "Great Vibes",cursive;fill:#f5f6fa;fill-opacity:0;stroke:#f5f6fa;stroke-width:1.4;stroke-linejoin:round}
-.in-svg tspan{stroke-dasharray:1100;stroke-dashoffset:1100}
-.in-line{fill:none;stroke:url(#ing);stroke-width:4;stroke-linecap:round;stroke-dasharray:520;stroke-dashoffset:520}
-.in-sub{font:14px var(--mono);color:var(--dim);opacity:0;transform:translateY(6px);transition:opacity .6s,transform .6s}
+.in-svg text{font:130px "Pinyon Script",cursive;fill:#f5f6fa;fill-opacity:0;stroke:#f5f6fa;stroke-width:1.2;stroke-linejoin:round}
+.in-svg tspan{stroke-dasharray:1200;stroke-dashoffset:1200}
+.in-line{fill:none;stroke:url(#ing);stroke-width:3.5;stroke-linecap:round;stroke-dasharray:540;stroke-dashoffset:540}
+.in-sub{font:14px var(--mono);color:var(--dim);opacity:0;transform:translateY(6px);transition:opacity .7s,transform .7s}
+.in-pen{position:absolute;left:0;top:0;overflow:visible;pointer-events:none;opacity:0;transform-origin:0 0;filter:drop-shadow(6px 10px 8px rgba(0,0,0,.55));transition:opacity .4s}
+#intro.play .in-pen{opacity:1}
+#intro.play .in-pen.lift{opacity:0;transition:opacity .8s}
 .in-skip{position:absolute;right:20px;bottom:20px;font:13px var(--mono);color:var(--mute);background:transparent;border:1px solid var(--line);border-radius:8px;padding:8px 14px;cursor:pointer}
 .in-skip:hover{color:var(--ink);border-color:var(--red)}
 #intro.play .in-cmd{opacity:1}
-#intro.play tspan{animation:in-draw .75s cubic-bezier(.5,0,.3,1) forwards;animation-delay:calc(.25s + var(--i) * .15s)}
-#intro.play .in-svg text{animation:in-fill .6s ease 2.2s forwards}
-#intro.play .in-line{animation:in-draw .7s ease-out 2.4s forwards}
-#intro.play .in-sub{opacity:1;transform:none;transition-delay:2.7s}
+#intro.play tspan{animation:in-draw 1.3s cubic-bezier(.45,0,.35,1) forwards;animation-delay:calc(.5s + var(--i) * .34s)}
+#intro.play .in-svg text{animation:in-fill 1s ease 5.1s forwards}
+#intro.play .in-line{animation:in-draw 1s ease-in-out 5.3s forwards}
+#intro.play .in-sub{opacity:1;transform:none;transition-delay:6s}
 @keyframes in-draw{to{stroke-dashoffset:0}}
-@keyframes in-fill{to{fill-opacity:1;stroke-width:.4}}
+@keyframes in-fill{to{fill-opacity:1;stroke-width:.3}}
 @media(max-width:600px){.in-cmd,.in-sub{font-size:12px}.in-sub{padding:0 16px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.ln{opacity:1}}
 </style>
@@ -286,28 +289,54 @@ html.in-lock{overflow:hidden}
 <div id="intro" aria-hidden="true">
   <div class="in-wrap">
     <div class="in-cmd">whoami</div>
-    <svg class="in-svg" viewBox="0 0 900 230" role="img"><text x="450" y="150" text-anchor="middle"><tspan style="--i:0">A</tspan><tspan style="--i:1">a</tspan><tspan style="--i:2">s</tspan><tspan style="--i:3">h</tspan><tspan style="--i:4">i</tspan><tspan style="--i:5">s</tspan><tspan style="--i:6">h</tspan><tspan style="--i:8" dx="34">A</tspan><tspan style="--i:9">r</tspan><tspan style="--i:10">y</tspan><tspan style="--i:11">a</tspan></text><path class="in-line" d="M210 192 C 380 178, 560 206, 700 184"/>
+    <svg class="in-svg" viewBox="100 20 710 200"><text x="450" y="150" text-anchor="middle"><tspan style="--i:0">A</tspan><tspan style="--i:1">a</tspan><tspan style="--i:2">s</tspan><tspan style="--i:3">h</tspan><tspan style="--i:4">i</tspan><tspan style="--i:5">s</tspan><tspan style="--i:6">h</tspan><tspan style="--i:7" dx="30">A</tspan><tspan style="--i:8">r</tspan><tspan style="--i:9">y</tspan><tspan style="--i:10">a</tspan></text><path class="in-line" d="M200 196 C 380 182, 560 210, 710 188"/>
       <defs><linearGradient id="ing" x1="0" x2="1"><stop offset="0" stop-color="#ff2e43"/><stop offset="1" stop-color="#3d7bff"/></linearGradient></defs></svg>
     <div class="in-sub">B.Tech CS · IIIT Delhi · building search, ranking and ML systems</div>
   </div>
+  <svg class="in-pen" width="1" height="1" viewBox="0 0 1 1"><g transform="rotate(-38)">
+    <defs><linearGradient id="nib" x1="0" x2="1"><stop offset="0" stop-color="#f6dc8b"/><stop offset=".6" stop-color="#c9a23f"/><stop offset="1" stop-color="#8a6a1f"/></linearGradient>
+    <linearGradient id="barrel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a3f52"/><stop offset=".45" stop-color="#141722"/><stop offset="1" stop-color="#05060a"/></linearGradient></defs>
+    <path d="M0 0 L24 -7 Q30 -7 32 -6 L32 6 Q30 7 24 7 Z" fill="url(#nib)"/>
+    <path d="M2 0 L22 0" stroke="#5a4512" stroke-width="1"/><circle cx="22" cy="0" r="1.6" fill="#5a4512"/>
+    <rect x="31" y="-7.5" width="16" height="15" rx="2" fill="#11141d"/>
+    <rect x="46" y="-9.5" width="100" height="19" rx="6" fill="url(#barrel)"/>
+    <rect x="96" y="-10" width="5" height="20" fill="#c9a23f"/><rect x="102" y="-10" width="2" height="20" fill="#ff2e43"/>
+    <rect x="104" y="-11.5" width="22" height="2.6" rx="1.3" fill="#c9a23f"/>
+    <path d="M146 -9.5 Q158 -9 160 0 Q158 9 146 9.5 Z" fill="#141722"/>
+  </g></svg>
   <button class="in-skip" type="button">Skip intro</button>
 </div>
 <script>
-/* cursive name intro: once per visit; skipped for reduced motion */
+/* cursive name intro, written by a fountain pen: once per visit; skipped for reduced motion */
 (function(){
   var el=document.getElementById('intro'),done=false;
   var seen=false;try{seen=sessionStorage.getItem('introSeen')==='1'}catch(e){}
   window.introDone=new Promise(function(res){window.__introRes=res});
   function finish(){if(done)return;done=true;try{sessionStorage.setItem('introSeen','1')}catch(e){}
     el.classList.add('out');document.documentElement.classList.remove('in-lock');
-    setTimeout(function(){el.remove();window.__introRes()},650);}
+    setTimeout(function(){el.remove();window.__introRes()},700);}
   if(seen||matchMedia('(prefers-reduced-motion: reduce)').matches){el.remove();window.__introRes();return}
   document.documentElement.classList.add('in-lock');
   el.addEventListener('click',finish);
   addEventListener('keydown',function k(e){removeEventListener('keydown',k);finish()});
-  var go=function(){el.classList.add('play');setTimeout(finish,3900)};
-  var f=document.fonts&&document.fonts.load?document.fonts.load('150px "Great Vibes"'):Promise.resolve();
-  Promise.race([f,new Promise(function(r){setTimeout(r,1500)})]).then(go,go);
+  /* timings in seconds; the CSS uses the same numbers */
+  var START=.5,STAG=.34,DRAW=1.3,LINE=5.3,LINED=1,LIFT=6.4,END=7.8;
+  var svg=el.querySelector('.in-svg'),txt=svg.querySelector('text'),line=svg.querySelector('.in-line'),pen=el.querySelector('.in-pen');
+  function pos(x,y){var m=svg.getScreenCTM(),s=svg.getBoundingClientRect().width/710;
+    pen.style.transform='translate('+(m.a*x+m.c*y+m.e)+'px,'+(m.b*x+m.d*y+m.f)+'px) scale('+Math.max(.6,Math.min(1.25,s*1.05))+')';}
+  function go(){
+    el.classList.add('play');var n=txt.getNumberOfChars(),t0=performance.now(),L=line.getTotalLength();
+    (function tick(){if(done)return;var t=(performance.now()-t0)/1000;
+      if(t<LINE){var j=Math.max(0,Math.min(n-1,Math.floor((t-START)/STAG))),e=txt.getExtentOfChar(j),p=Math.max(0,Math.min(1,(t-START-j*STAG)/DRAW));
+        if(t>START+(n-1)*STAG+DRAW)p=1;
+        pos(e.x+e.width*(.12+.83*p),e.y+e.height*(.62+.24*Math.sin(p*Math.PI*4)));}
+      else if(t<LIFT){var q=Math.min(1,(t-LINE)/LINED),pt=line.getPointAtLength(L*q);pos(pt.x,pt.y);}
+      else pen.classList.add('lift');
+      requestAnimationFrame(tick);})();
+    setTimeout(finish,END*1000);
+  }
+  var f=document.fonts&&document.fonts.load?document.fonts.load('130px "Pinyon Script"'):Promise.resolve();
+  Promise.race([f,new Promise(function(r){setTimeout(r,3000)})]).then(go,go);
 })();
 </script>
 
