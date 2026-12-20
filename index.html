@@ -269,16 +269,13 @@ html.in-lock{overflow:hidden}
 .in-svg tspan{stroke-dasharray:1200;stroke-dashoffset:1200}
 .in-line{fill:none;stroke:url(#ing);stroke-width:3.5;stroke-linecap:round;stroke-dasharray:540;stroke-dashoffset:540}
 .in-sub{font:14px var(--mono);color:var(--dim);opacity:0;transform:translateY(6px);transition:opacity .7s,transform .7s}
-.in-pen{position:absolute;left:0;top:0;overflow:visible;pointer-events:none;opacity:0;transform-origin:0 0;filter:drop-shadow(6px 10px 8px rgba(0,0,0,.55));transition:opacity .4s}
-#intro.play .in-pen{opacity:1}
-#intro.play .in-pen.lift{opacity:0;transition:opacity .8s}
 .in-skip{position:absolute;right:20px;bottom:20px;font:13px var(--mono);color:var(--mute);background:transparent;border:1px solid var(--line);border-radius:8px;padding:8px 14px;cursor:pointer}
 .in-skip:hover{color:var(--ink);border-color:var(--red)}
 #intro.play .in-cmd{opacity:1}
-#intro.play tspan{animation:in-draw 1.3s cubic-bezier(.45,0,.35,1) forwards;animation-delay:calc(.5s + var(--i) * .34s)}
-#intro.play .in-svg text{animation:in-fill 1s ease 5.1s forwards}
-#intro.play .in-line{animation:in-draw 1s ease-in-out 5.3s forwards}
-#intro.play .in-sub{opacity:1;transform:none;transition-delay:6s}
+#intro.play tspan{animation:in-draw .5s ease-in-out forwards;animation-delay:calc(.5s + var(--i) * .5s)}
+#intro.play .in-svg text{animation:in-fill .9s ease 6s forwards}
+#intro.play .in-line{animation:in-draw .9s ease-in-out 6.2s forwards}
+#intro.play .in-sub{opacity:1;transform:none;transition-delay:6.8s}
 @keyframes in-draw{to{stroke-dashoffset:0}}
 @keyframes in-fill{to{fill-opacity:1;stroke-width:.3}}
 @media(max-width:600px){.in-cmd,.in-sub{font-size:12px}.in-sub{padding:0 16px}}
@@ -293,21 +290,10 @@ html.in-lock{overflow:hidden}
       <defs><linearGradient id="ing" x1="0" x2="1"><stop offset="0" stop-color="#ff2e43"/><stop offset="1" stop-color="#3d7bff"/></linearGradient></defs></svg>
     <div class="in-sub">B.Tech CS · IIIT Delhi · building search, ranking and ML systems</div>
   </div>
-  <svg class="in-pen" width="1" height="1" viewBox="0 0 1 1"><g transform="rotate(-38)">
-    <defs><linearGradient id="nib" x1="0" x2="1"><stop offset="0" stop-color="#f6dc8b"/><stop offset=".6" stop-color="#c9a23f"/><stop offset="1" stop-color="#8a6a1f"/></linearGradient>
-    <linearGradient id="barrel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a3f52"/><stop offset=".45" stop-color="#141722"/><stop offset="1" stop-color="#05060a"/></linearGradient></defs>
-    <path d="M0 0 L24 -7 Q30 -7 32 -6 L32 6 Q30 7 24 7 Z" fill="url(#nib)"/>
-    <path d="M2 0 L22 0" stroke="#5a4512" stroke-width="1"/><circle cx="22" cy="0" r="1.6" fill="#5a4512"/>
-    <rect x="31" y="-7.5" width="16" height="15" rx="2" fill="#11141d"/>
-    <rect x="46" y="-9.5" width="100" height="19" rx="6" fill="url(#barrel)"/>
-    <rect x="96" y="-10" width="5" height="20" fill="#c9a23f"/><rect x="102" y="-10" width="2" height="20" fill="#ff2e43"/>
-    <rect x="104" y="-11.5" width="22" height="2.6" rx="1.3" fill="#c9a23f"/>
-    <path d="M146 -9.5 Q158 -9 160 0 Q158 9 146 9.5 Z" fill="#141722"/>
-  </g></svg>
   <button class="in-skip" type="button">Skip intro</button>
 </div>
 <script>
-/* cursive name intro, written by a fountain pen: once per visit; skipped for reduced motion */
+/* cursive name intro, written letter by letter: once per visit; skipped for reduced motion */
 (function(){
   var el=document.getElementById('intro'),done=false;
   var seen=false;try{seen=sessionStorage.getItem('introSeen')==='1'}catch(e){}
@@ -319,22 +305,8 @@ html.in-lock{overflow:hidden}
   document.documentElement.classList.add('in-lock');
   el.addEventListener('click',finish);
   addEventListener('keydown',function k(e){removeEventListener('keydown',k);finish()});
-  /* timings in seconds; the CSS uses the same numbers */
-  var START=.5,STAG=.34,DRAW=1.3,LINE=5.3,LINED=1,LIFT=6.4,END=7.8;
-  var svg=el.querySelector('.in-svg'),txt=svg.querySelector('text'),line=svg.querySelector('.in-line'),pen=el.querySelector('.in-pen');
-  function pos(x,y){var m=svg.getScreenCTM(),s=svg.getBoundingClientRect().width/710;
-    pen.style.transform='translate('+(m.a*x+m.c*y+m.e)+'px,'+(m.b*x+m.d*y+m.f)+'px) scale('+Math.max(.6,Math.min(1.25,s*1.05))+')';}
-  function go(){
-    el.classList.add('play');var n=txt.getNumberOfChars(),t0=performance.now(),L=line.getTotalLength();
-    (function tick(){if(done)return;var t=(performance.now()-t0)/1000;
-      if(t<LINE){var j=Math.max(0,Math.min(n-1,Math.floor((t-START)/STAG))),e=txt.getExtentOfChar(j),p=Math.max(0,Math.min(1,(t-START-j*STAG)/DRAW));
-        if(t>START+(n-1)*STAG+DRAW)p=1;
-        pos(e.x+e.width*(.12+.83*p),e.y+e.height*(.62+.24*Math.sin(p*Math.PI*4)));}
-      else if(t<LIFT){var q=Math.min(1,(t-LINE)/LINED),pt=line.getPointAtLength(L*q);pos(pt.x,pt.y);}
-      else pen.classList.add('lift');
-      requestAnimationFrame(tick);})();
-    setTimeout(finish,END*1000);
-  }
+  /* letters are written one after another; the CSS holds the timings */
+  function go(){el.classList.add('play');setTimeout(finish,8000)}
   var f=document.fonts&&document.fonts.load?document.fonts.load('130px "Pinyon Script"'):Promise.resolve();
   Promise.race([f,new Promise(function(r){setTimeout(r,3000)})]).then(go,go);
 })();
