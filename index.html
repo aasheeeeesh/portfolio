@@ -262,38 +262,35 @@ html.in-lock{overflow:hidden}
 #intro{position:fixed;inset:0;z-index:100;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 45%,#10142a 0%,var(--bg) 62%);transition:opacity .7s ease,transform .7s ease;cursor:pointer;overflow:hidden}
 #intro.out{opacity:0;transform:translateY(-3%);pointer-events:none}
 .in-wrap{width:min(92vw,900px);text-align:center}
-.in-cmd{font:14px var(--mono);color:var(--mute);opacity:0;transition:opacity .6s}
-.in-cmd::before{content:"$ ";color:var(--red)}
 .in-svg{display:block;width:100%;height:auto;overflow:visible}
 .in-svg text{font:130px "Pinyon Script",cursive;fill:#f5f6fa;fill-opacity:0;stroke:#f5f6fa;stroke-width:1.2;stroke-linejoin:round}
-.in-svg tspan{stroke-dasharray:1200;stroke-dashoffset:1200}
+.in-sweep{transform:translateX(-800px)}
 .in-line{fill:none;stroke:url(#ing);stroke-width:3.5;stroke-linecap:round;stroke-dasharray:540;stroke-dashoffset:540}
 .in-sub{font:14px var(--mono);color:var(--dim);opacity:0;transform:translateY(6px);transition:opacity .7s,transform .7s}
 .in-skip{position:absolute;right:20px;bottom:20px;font:13px var(--mono);color:var(--mute);background:transparent;border:1px solid var(--line);border-radius:8px;padding:8px 14px;cursor:pointer}
 .in-skip:hover{color:var(--ink);border-color:var(--red)}
-#intro.play .in-cmd{opacity:1}
-#intro.play tspan{animation:in-draw .5s ease-in-out forwards;animation-delay:calc(.5s + var(--i) * .5s)}
-#intro.play .in-svg text{animation:in-fill .9s ease 6s forwards}
-#intro.play .in-line{animation:in-draw .9s ease-in-out 6.2s forwards}
-#intro.play .in-sub{opacity:1;transform:none;transition-delay:6.8s}
+#intro.play .in-sweep{animation:in-sweep 4.2s cubic-bezier(.35,.05,.65,.95) .4s forwards}
+#intro.play .in-svg text{animation:in-fill .9s ease 4.4s forwards}
+#intro.play .in-line{animation:in-draw .9s ease-in-out 4.6s forwards}
+#intro.play .in-sub{opacity:1;transform:none;transition-delay:5.2s}
 @keyframes in-draw{to{stroke-dashoffset:0}}
+@keyframes in-sweep{to{transform:translateX(0)}}
 @keyframes in-fill{to{fill-opacity:1;stroke-width:.3}}
-@media(max-width:600px){.in-cmd,.in-sub{font-size:12px}.in-sub{padding:0 16px}}
+@media(max-width:600px){.in-sub{font-size:12px}.in-sub{padding:0 16px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.ln{opacity:1}}
 </style>
 </head>
 <body>
 <div id="intro" aria-hidden="true">
   <div class="in-wrap">
-    <div class="in-cmd">whoami</div>
-    <svg class="in-svg" viewBox="100 20 710 200"><text x="450" y="150" text-anchor="middle"><tspan style="--i:0">A</tspan><tspan style="--i:1">a</tspan><tspan style="--i:2">s</tspan><tspan style="--i:3">h</tspan><tspan style="--i:4">i</tspan><tspan style="--i:5">s</tspan><tspan style="--i:6">h</tspan><tspan style="--i:7" dx="30">A</tspan><tspan style="--i:8">r</tspan><tspan style="--i:9">y</tspan><tspan style="--i:10">a</tspan></text><path class="in-line" d="M200 196 C 380 182, 560 210, 710 188"/>
+    <svg class="in-svg" viewBox="100 20 710 200"><defs><linearGradient id="inmg" x1="0" x2="1"><stop offset="0" stop-color="#fff"/><stop offset=".88" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient><mask id="inm" maskUnits="userSpaceOnUse" x="0" y="0" width="900" height="240"><rect class="in-sweep" x="100" y="0" width="800" height="240" fill="url(#inmg)"/></mask></defs><text x="450" y="150" text-anchor="middle" mask="url(#inm)">Aashish<tspan dx="30">A</tspan>rya</text><path class="in-line" d="M200 196 C 380 182, 560 210, 710 188"/>
       <defs><linearGradient id="ing" x1="0" x2="1"><stop offset="0" stop-color="#ff2e43"/><stop offset="1" stop-color="#3d7bff"/></linearGradient></defs></svg>
     <div class="in-sub">B.Tech CS · IIIT Delhi · building search, ranking and ML systems</div>
   </div>
   <button class="in-skip" type="button">Skip intro</button>
 </div>
 <script>
-/* cursive name intro, written letter by letter: once per visit; skipped for reduced motion */
+/* cursive name intro, written in one stroke: once per visit; skipped for reduced motion */
 (function(){
   var el=document.getElementById('intro'),done=false;
   var seen=false;try{seen=sessionStorage.getItem('introSeen')==='1'}catch(e){}
@@ -305,8 +302,8 @@ html.in-lock{overflow:hidden}
   document.documentElement.classList.add('in-lock');
   el.addEventListener('click',finish);
   addEventListener('keydown',function k(e){removeEventListener('keydown',k);finish()});
-  /* letters are written one after another; the CSS holds the timings */
-  function go(){el.classList.add('play');setTimeout(finish,8000)}
+  /* the name is written in one continuous left-to-right stroke; the CSS holds the timings */
+  function go(){el.classList.add('play');setTimeout(finish,6800)}
   var f=document.fonts&&document.fonts.load?document.fonts.load('130px "Pinyon Script"'):Promise.resolve();
   Promise.race([f,new Promise(function(r){setTimeout(r,3000)})]).then(go,go);
 })();
