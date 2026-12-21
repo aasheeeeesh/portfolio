@@ -198,11 +198,12 @@ nav .in{display:flex;align-items:center;gap:16px;padding:12px max(5vw,16px)}
 .checks b{font:600 18px/1.3 var(--head)}
 .checks small{display:block;color:var(--blue2);font:13px var(--mono);margin-top:4px}
 .checks p{color:var(--mute);font-size:15px;margin-top:6px}
+.checks .ln{display:flex;flex-direction:column;align-items:flex-end;gap:8px}
 .checks a{font-size:15px;font-weight:500;text-decoration:none;border-bottom:1.5px solid var(--red);padding:4px 0;white-space:nowrap}
 .interests{display:flex;flex-wrap:wrap;gap:8px;margin-top:32px;align-items:center;color:var(--dim);font:13px var(--mono)}
 .interests span{font:15px Inter,sans-serif;padding:7px 14px;border-radius:999px;border:1px solid var(--line);color:var(--ink)}
 @media(max-width:820px){.checks{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:420px){.checks li{grid-template-columns:32px minmax(0,1fr)}.checks a{grid-column:2;justify-self:start}}
+@media(max-width:420px){.checks li{grid-template-columns:32px minmax(0,1fr)}.checks .ln{grid-column:2;flex-direction:row;gap:20px}}
 
 /* contact */
 .contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
@@ -542,15 +543,15 @@ $('rows').innerHTML=R.map(([l,v,max])=>`<div class="row u"><span>${esc(l)}</span
 const tick='<svg viewBox="0 0 32 32" aria-hidden="true"><rect x="1" y="1" width="30" height="30" rx="9" fill="rgba(61,123,255,.16)" stroke="#3d7bff"/><path d="M9.5 16.5l4.5 4.5 8.5-10" fill="none" stroke="#ff2e43" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 const C=[
   ['Introduction to Evals','Claude Academy · December 2026','Course on evaluating the output of LLM applications.','https://academy.claude.com/verify/ec80938e5026a48a87acb529a40d53cd'],
-  ['Spec-Driven Development with Kiro','AWS Training & Certification · December 2026','Course on building software from written specs with the Kiro IDE.','aws-kiro-spec-driven-certificate.pdf'],
   ['Introduction to Model Context Protocol','Claude Academy · December 2026','Course on connecting LLMs to external tools and data through MCP.','https://academy.claude.com/verify/50365d423ac93f72dd248f8f62b54ea9'],
   ['Introduction to Agentic AI on AWS','AWS Training & Certification · December 2026','Course on the basics of AI agents and running them on AWS.','aws-agentic-ai-certificate.pdf'],
-  ['Anthropic Claude certifications','Anthropic · May 2026','Using Claude for software engineering, AI-assisted development and prompt engineering.','claude_code_certificate2.pdf'],
-  ['GitHub Foundations','GitHub · May 2026','Git, repositories, branches and collaboration workflows.','github_foundations_certificate.pdf'],
-  ['Feature Engineering','Kaggle · August 2025','Feature creation, preprocessing and optimisation for better ML models.','Aashish Arya - Feature Engineering.png'],
-  ['Software Engineering Job Simulation','Accenture via Forage · July 2025','Architecture, security, programming, testing and Agile delivery.','accenture.png']
+  ['Feature Engineering','Kaggle · July 2025','Feature creation, preprocessing and optimisation for better ML models.','Aashish Arya - Feature Engineering.png'],
+  ['Spec-Driven Development with Kiro','AWS Training & Certification · December 2026','Course on building software from written specs with the Kiro IDE.','aws-kiro-spec-driven-certificate.pdf'],
+  ['Software Engineering Job Simulation','Accenture via Forage · July 2025','Architecture, security, programming, testing and Agile delivery.','accenture.png'],
+  ['GitHub Foundations, parts 1 and 2','Microsoft Learn · May 2026','Git, repositories, branches and collaboration workflows.',[['Part 1','github_foundations_certificate.pdf'],['Part 2','github_foundations_certificate2.pdf']]],
+  ['Claude Code 101 and Claude 101','Anthropic · May 2026','Introductory courses on Claude and on coding with Claude Code.',[['Claude Code','claude_code_Cert.png'],['Claude 101','claude_code_certificate2.pdf']]]
 ];
-$('checks').innerHTML=C.map(([n,w,d,f])=>`<li class="u">${tick}<div><b>${esc(n)}</b><small>${esc(w)}</small><p>${esc(d)}</p></div><a href="${esc(encodeURI(f))}" target="_blank" rel="noopener" aria-label="${/^https/.test(f)?'Verify':'View'} ${esc(n)}">${/^https/.test(f)?'Verify':'View'}</a></li>`).join('');
+$('checks').innerHTML=C.map(([n,w,d,f])=>`<li class="u">${tick}<div><b>${esc(n)}</b><small>${esc(w)}</small><p>${esc(d)}</p></div><div class="ln">${(Array.isArray(f)?f:[[/^https/.test(f)?'Verify':'View',f]]).map(([t,u])=>`<a href="${esc(encodeURI(u))}" target="_blank" rel="noopener" aria-label="${esc(Array.isArray(f)?`View ${t} certificate`:`${t} ${n}`)}">${esc(t)}</a>`).join('')}</div></li>`).join('');
 $('interests').insertAdjacentHTML('beforeend',['Competitive programming','Machine learning','Open source','Data science','Search and ranking'].map(x=>`<span>${esc(x)}</span>`).join(''));
 
 /* sections, nav, hero console */
