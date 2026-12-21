@@ -353,7 +353,7 @@ html.in-lock{overflow:hidden}
         <div class="u"><b data-n="7">7</b><span>CGPA at IIIT Delhi</span></div>
         <div class="u"><b data-n="8">8</b><span>projects shipped</span></div>
         <div class="u"><b data-n="350">350</b><span>coding problems solved</span></div>
-        <div class="u"><b data-n="4">4</b><span>certifications</span></div>
+        <div class="u"><b data-n="8">8</b><span>certifications</span></div>
       </div>
     </div>
     <div class="edu">
@@ -441,7 +441,7 @@ html.in-lock{overflow:hidden}
 <section class="band step b2" id="certs" data-name="Certificates" data-cmd="Verify certificates">
   <div class="scan"></div>
   <div class="wrap">
-    <div class="head"><h2>Four checks passed</h2><span class="st">certificates</span></div>
+    <div class="head"><h2>Eight checks passed</h2><span class="st">certificates</span></div>
     <ul class="checks" id="checks"></ul>
     <div class="interests u" id="interests"><span style="border:0;padding:0;color:var(--dim);font:13px var(--mono)">Beyond code:</span></div>
   </div>
@@ -541,12 +541,16 @@ $('rows').innerHTML=R.map(([l,v,max])=>`<div class="row u"><span>${esc(l)}</span
 /* certificates */
 const tick='<svg viewBox="0 0 32 32" aria-hidden="true"><rect x="1" y="1" width="30" height="30" rx="9" fill="rgba(61,123,255,.16)" stroke="#3d7bff"/><path d="M9.5 16.5l4.5 4.5 8.5-10" fill="none" stroke="#ff2e43" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 const C=[
+  ['Introduction to Evals','Claude Academy · December 2026','Course on evaluating the output of LLM applications.','https://academy.claude.com/verify/ec80938e5026a48a87acb529a40d53cd'],
+  ['Spec-Driven Development with Kiro','AWS Training & Certification · December 2026','Course on building software from written specs with the Kiro IDE.','aws-kiro-spec-driven-certificate.pdf'],
+  ['Introduction to Model Context Protocol','Claude Academy · December 2026','Course on connecting LLMs to external tools and data through MCP.','https://academy.claude.com/verify/50365d423ac93f72dd248f8f62b54ea9'],
+  ['Introduction to Agentic AI on AWS','AWS Training & Certification · December 2026','Course on the basics of AI agents and running them on AWS.','aws-agentic-ai-certificate.pdf'],
   ['Anthropic Claude certifications','Anthropic · May 2026','Using Claude for software engineering, AI-assisted development and prompt engineering.','claude_code_certificate2.pdf'],
   ['GitHub Foundations','GitHub · May 2026','Git, repositories, branches and collaboration workflows.','github_foundations_certificate.pdf'],
   ['Feature Engineering','Kaggle · August 2025','Feature creation, preprocessing and optimisation for better ML models.','Aashish Arya - Feature Engineering.png'],
   ['Software Engineering Job Simulation','Accenture via Forage · July 2025','Architecture, security, programming, testing and Agile delivery.','accenture.png']
 ];
-$('checks').innerHTML=C.map(([n,w,d,f])=>`<li class="u">${tick}<div><b>${esc(n)}</b><small>${esc(w)}</small><p>${esc(d)}</p></div><a href="${esc(encodeURI(f))}" target="_blank" rel="noopener">View</a></li>`).join('');
+$('checks').innerHTML=C.map(([n,w,d,f])=>`<li class="u">${tick}<div><b>${esc(n)}</b><small>${esc(w)}</small><p>${esc(d)}</p></div><a href="${esc(encodeURI(f))}" target="_blank" rel="noopener" aria-label="${/^https/.test(f)?'Verify':'View'} ${esc(n)}">${/^https/.test(f)?'Verify':'View'}</a></li>`).join('');
 $('interests').insertAdjacentHTML('beforeend',['Competitive programming','Machine learning','Open source','Data science','Search and ranking'].map(x=>`<span>${esc(x)}</span>`).join(''));
 
 /* sections, nav, hero console */
